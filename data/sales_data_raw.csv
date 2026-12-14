@@ -1,0 +1,1026 @@
+order_id,order_date,customer_id,customer_name,city,product_id,product_name,category,quantity,unit_price,discount,payment_method
+O0528,2025-02-16,C032,Priya Gupta,Mumbai,P002,Mouse,Electronics,5,650,0.1,UPI
+O0360,2025-06-11,C049,Vijay Desai,Nashik,P008,T-Shirt,Clothing,7,650,0.15,Card
+O0448,2025-07-04,C082,Priya Gupta,Mumbai,P004,Office Chair,Furniture,5,7500,0.0,Card
+O0032,2025-03-29,C039,Vijay Gupta,Nashik,P002,Mouse,Electronics,4,650,0.1,Card
+O0622,2025-05-05,C053,Amit Sharma,Delhi,P002,Mouse,Electronics,7,650,0.1,Cash
+O0591,2025-02-01,C059,Vijay Sharma,Nashik,P008,T-Shirt,Clothing,8,650,0.0,Card
+O0906,2025-05-02,C023,Amit Joshi,Delhi,P010,Headphones,Electronics,6,2500,0.1,Cash
+O0738,2025-04-25,C046,Neha Desai,PUNE,P008,T-Shirt,Clothing,9,650,0.05,Card
+O0077,2025-11-03,C064,Sneha Patil,Nashik,P002,Mouse,Electronics,2,650,0.1,UPI
+O0949,2025-05-16,C021,Rahul Joshi,Pune,P008,T-Shirt,Clothing,6,650,0.15,UPI
+O0433,2025-04-22,C010,Pooja Sharma,Bengaluru,P006,Notebook,Stationery,2,80,0.1,Cash
+O0071,2025-10-07,C070,Pooja Patil,Bengaluru,P010,Headphones, electronics ,6,2500,0.05,UPI
+O0681,2025-10-08,C029,Vijay Joshi,Nashik,P010,Headphones,Electronics,8,2500,0.1,Card
+O0102,2025-12-19,C052,Priya Sharma,Mumbai,P004,Office Chair,Furniture,9,7500,0.15,Card
+O0846,2025-03-05,C059,Vijay Sharma,Nashik,P010,Headphones,Electronics,8,2500,0.0,Card
+O0657,2025-09-21,C048,Anjali Desai,Delhi,P006,Notebook,Stationery,6,80,0.1,UPI
+O0311,2025-11-06,C030,Pooja Joshi,Bengaluru,P008,T-Shirt,Clothing,4,650,0.15,Card
+O0345,2025-09-22,C051,Rahul Sharma,Pune,P006,Notebook,Stationery,10,80,0.05,Card
+O0838,2025-11-15,C042,Priya Desai,Mumbai,P007,Pen Set,Stationery,2,150,0.05,UPI
+O0175,2025-03-29,C016,Neha Patil,Pune,P008,T-Shirt,Clothing,7,650,0.1,UPI
+O0097,2025-11-23,C053,Amit Sharma,Delhi,P010,Headphones,Electronics,2,2500,0.0,Cash
+O0823,2025-05-19,C083,Amit Gupta,Delhi,P009,Jeans,Clothing,6,1800,0.15,Card
+O0599,2025-02-10,C091,Rahul Desai,Pune,P007,Pen Set,Stationery,3,150,0.15,Card
+O0219,2025-07-11,C086,Neha Gupta,Pune,P005,Desk,Furniture,4,12000,0.15,Cash
+O0421,2025-03-18,C005,Karan Sharma,Bengaluru,P005,Desk, furniture ,5,12000,0.0,UPI
+O0209,2025-03-30,C098,Anjali Desai,Delhi,P004,Office Chair,Furniture,5,7500,0.0,Cash
+O0775,2025-09-30,C041,Rahul Desai,Pune,P001,Laptop,Electronics,1,55000,0.05,UPI
+O0291,2025-06-16,C075,Karan Joshi,Bengaluru,P005,Desk,Furniture,1,12000,0.0,Cash
+O0890,2025-09-27,C008,Anjali Sharma,Delhi,P007,Pen Set, stationery ,6,150,0.05,Card
+O0671,2025-07-17,C005,Karan Sharma,Bengaluru,P002,Mouse,Electronics,3,650,0.05,UPI
+O0904,2025-10-20,C065,Karan Patil,Bengaluru,P006,Notebook, stationery ,10,80,0.0,UPI
+O0005,2025-05-27,C065,Karan Patil,Bengaluru,P008,T-Shirt,Clothing,9,650,0.1,Card
+O0013,2025-09-08,C013,Amit Patil,Delhi,P005,Desk,Furniture,5,12000,0.05,UPI
+O0330,2025-12-07,C006,Neha Sharma,Pune,P006,Notebook, stationery ,4,80,0.0,Cash
+O0002,2025-03-15,C070,Pooja Patil,Bengaluru,P001,Laptop,Electronics,1,55000,0.1,Cash
+O0763,2025-09-17,C089,Vijay Gupta,Nashik,P005,Desk,Furniture,8,12000,0.0,UPI
+O0491,2025-10-06,C094,Sneha Desai,Nashik,P008,T-Shirt, clothing ,2,650,0.15,UPI
+O0351,2025-03-04,C067,Rohan Patil,Mumbai,P010,Headphones, electronics ,2,2500,0.15,UPI
+O0501,2025-12-06,C068,Anjali Patil,Delhi,P008,T-Shirt,Clothing,10,650,0.1,Card
+O0308,2025-09-29,C085,Karan Gupta,Bengaluru,P009,Jeans,Clothing,7,1800,0.05,Card
+O0854,2025-10-25,C004,Sneha Sharma,Nashik,P009,Jeans,Clothing,7,1800,0.1,Cash
+O0352,2025-04-13,C014,Sneha Patil,Nashik,P008,T-Shirt,Clothing,3,650,0.05,Cash
+O0644,2025-07-18,C044,Sneha Desai,Nashik,P004,Office Chair,Furniture,7,7500,0.0,Card
+O0440,2025-05-03,C003,Amit Sharma,Delhi,P001,Laptop,Electronics,8,55000,0.0,Cash
+O0820,2025-02-08,C011,Rahul Patil,Pune,P008,T-Shirt, clothing ,3,650,0.15,Card
+O0834,2025-03-14,C050,Pooja Desai,Bengaluru,P007,Pen Set, stationery ,1,150,0.1,Cash
+O0519,2025-07-16,C024,Sneha Joshi,Nashik,P010,Headphones, electronics ,8,2500,0.0,Cash
+O0555,2025-02-28,C079,Vijay Joshi,Nashik,P005,Desk,Furniture,3,12000,0.05,Cash
+O0290,2025-07-03,C080,Pooja Joshi,Bengaluru,P009,Jeans,Clothing,1,1800,0.0,UPI
+O0293,2025-08-17,C040,Pooja Gupta,Bengaluru,P007,Pen Set,Stationery,4,150,0.05,Card
+O0214,2025-09-28,C087,Rohan Gupta,Mumbai,P001,Laptop,Electronics,8,55000,0.05,Cash
+O0967,2025-07-25,C063,Amit Patil,Delhi,P009,Jeans, clothing ,5,1800,0.0,Card
+O0060,2025-02-25,C100,Pooja Desai,Bengaluru,P010,Headphones,Electronics,9,2500,0.0,Cash
+O0693,2025-03-24,C098,Anjali Desai,Delhi,P010,Headphones,Electronics,2,2500,0.1,UPI
+O0322,2025-03-08,C013,Amit Patil,Delhi,P004,Office Chair,Furniture,10,7500,0.0,Card
+O0011,2025-05-14,C075,Karan Joshi,Bengaluru,P010,Headphones,Electronics,10,2500,0.05,UPI
+O0332,2025-03-18,C022,Priya Joshi,Mumbai,P009,Jeans,Clothing,10,1800,0.1,Card
+O0335,2025-06-08,C013,Amit Patil,Delhi,P008,T-Shirt,Clothing,2,650,0.15,Card
+O0919,2025-05-29,C089,Vijay Gupta,Nashik,P006,Notebook,Stationery,8,80,0.15,Cash
+O0087,2025-06-23,C007,Rohan Sharma,Mumbai,P009,Jeans,Clothing,6,1800,0.05,UPI
+O0333,2025-10-03,C064,Sneha Patil,Nashik,P003,Keyboard,Electronics,1,1500,0.1,Cash
+O0744,2025-02-07,C066,Neha Patil,Pune,P002,Mouse,Electronics,4,650,0.1,Card
+O0451,2025-03-22,C080,Pooja Joshi,Bengaluru,P009,Jeans,Clothing,9,1800,0.0,UPI
+O0469,2025-07-07,C019,Vijay Patil,Nashik,P008,T-Shirt,Clothing,3,650,0.0,Cash
+O0306,2025-08-03,C096,Neha Desai,Pune,P004,Office Chair,Furniture,1,7500,0.05,UPI
+O0031,2025-07-01,C016,Neha Patil,Pune,P010,Headphones,Electronics,7,2500,0.05,Card
+O0559,2025-02-28,C079,Vijay Joshi,Nashik,P002,Mouse,Electronics,10,650,0.0,Cash
+O0406,2025-03-01,C053,Amit Sharma,Delhi,P002,Mouse,Electronics,4,650,0.05,Card
+O0055,2025-03-28,C024,Sneha Joshi,Nashik,P010,Headphones,Electronics,1,2500,0.0,Card
+O0024,2025-12-25,C044,Sneha Desai,Nashik,P004,Office Chair,Furniture,3,7500,0.05,Card
+O0019,2025-04-12,C071,Rahul Joshi,Pune,P005,Desk,Furniture,8,12000,0.1,Card
+O0482,2025-02-24,C007,Rohan Sharma,Mumbai,P010,Headphones,Electronics,2,2500,0.0,Card
+O0004,2025-07-02,C046,Neha Desai,Pune,P009,Jeans,Clothing,4,1800,0.0,Cash
+O0232,2025-11-22,C033,Amit Gupta,DELHI,P006,Notebook, stationery ,10,80,0.05,Card
+O0356,2025-07-09,C098,Anjali Desai,Delhi,P008,T-Shirt,Clothing,4,650,0.05,Cash
+O0674,2025-04-30,C038,Anjali Gupta,Delhi,P004,Office Chair,Furniture,7,7500,0.15,UPI
+O0757,2025-11-01,C073,Amit Joshi,Delhi,P001,Laptop, electronics ,9,55000,0.1,Card
+O0844,2025-07-16,C064,Sneha Patil,Nashik,P003,Keyboard,Electronics,7,1500,0.1,Card
+O0668,2025-10-20,C045,Karan Desai,Bengaluru,P001,Laptop,Electronics,10,55000,0.05,Card
+O0216,2025-06-11,C086,Neha Gupta,Pune,P003,Keyboard,Electronics,1,1500,0.15,Card
+O0635,2025-02-07,C085,Karan Gupta,Bengaluru,P001,Laptop,Electronics,2,55000,0.1,Card
+O0319,2025-01-28,C095,Karan Desai,Bengaluru,P001,Laptop,Electronics,9,55000,0.0,Cash
+O0987,invalid-date,C025,Karan Joshi,Bengaluru,P004,Office Chair,Furniture,10,7500,0.0,Cash
+O0353,2025-09-28,C092,Priya Desai,MUMBAI,P010,Headphones,Electronics,3,2500,0.15,Card
+O0716,2025-06-29,C093,Amit Desai,DELHI,P001,Laptop,Electronics,1,55000,0.15,Cash
+O0395,2025-05-04,C009,Vijay Sharma,Nashik,P008,T-Shirt,Clothing,2,650,0.0,UPI
+O0199,2025-06-01,C001,Rahul Sharma,PUNE,P006,Notebook,Stationery,3,80,0.0,Cash
+O0595,2025-06-04,C027,Rohan Joshi,MUMBAI,P008,T-Shirt,Clothing,2,650,0.15,UPI
+O0864,2025-11-08,C041,Rahul Desai,Pune,P001,Laptop,Electronics,8,55000,0.1,Cash
+O0925,2025-02-26,C089,Vijay Gupta,NASHIK,P003,Keyboard, electronics ,1,1500,0.0,Cash
+O0040,2025-08-31,C072,Priya Joshi,Mumbai,P005,Desk,Furniture,5,12000,0.05,Card
+O0791,2025-06-06,C047,Rohan Desai,Mumbai,P003,Keyboard,Electronics,4,1500,0.1,UPI
+O0315,2025-08-26,C018,Anjali Patil,Delhi,P007,Pen Set,Stationery,5,150,0.0,Card
+O0762,2025-04-23,C071,Rahul Joshi,Pune,P008,T-Shirt,Clothing,3,650,0.1,UPI
+O0581,2025-10-18,C025,Karan Joshi,Bengaluru,P008,T-Shirt,Clothing,3,650,0.05,UPI
+O0067,2025-04-13,C020,Pooja Patil,BENGALURU,P001,Laptop,Electronics,4,55000,0.15,Cash
+O0718,2025-09-02,C004,Sneha Sharma,Nashik,P002,Mouse,Electronics,8,650,0.1,Cash
+O0068,2025-07-02,C098,Anjali Desai,Delhi,P004,Office Chair,Furniture,6,7500,0.05,UPI
+O0295,2025-07-04,C094,Sneha Desai,Nashik,P006,Notebook, stationery ,5,80,0.0,UPI
+O0922,2025-01-10,C032,Priya Gupta,Mumbai,P006,Notebook,Stationery,1,80,0.1,Cash
+O0465,2025-04-14,C012,Priya Patil,Mumbai,P010,Headphones,Electronics,1,2500,0.0,Cash
+O0108,2025-10-09,C049,Vijay Desai,Nashik,P009,Jeans,Clothing,4,1800,0.05,Card
+O0630,2025-07-14,C019,Vijay Patil,Nashik,P005,Desk,Furniture,9,12000,0.15,Card
+O0577,2025-11-04,C004,Sneha Sharma,Nashik,P008,T-Shirt,Clothing,4,650,0.05,Cash
+O0255,2025-04-27,C005,Karan Sharma,Bengaluru,P007,Pen Set,Stationery,2,150,0.0,Cash
+O0724,2025-01-19,C051,Rahul Sharma,Pune,P008,T-Shirt,Clothing,5,650,0.05,UPI
+O0930,2025-07-31,C054,Sneha Sharma,Nashik,P008,T-Shirt,Clothing,10,650,0.05,Card
+O0540,2025-05-13,C058,Anjali Sharma,DELHI,P006,Notebook, stationery ,10,80,0.15,UPI
+O0916,2025-03-06,C079,Vijay Joshi,Nashik,P005,Desk,Furniture,3,12000,0.15,UPI
+O0526,2025-03-13,C023,Amit Joshi,Delhi,P008,T-Shirt, clothing ,8,650,0.0,Cash
+O0544,2025-06-08,C042,Priya Desai,Mumbai,P006,Notebook,Stationery,5,80,0.1,Cash
+O0755,2025-01-07,C046,Neha Desai,Pune,P009,Jeans,Clothing,1,1800,0.05,Card
+O0101,2025-09-27,C078,Anjali Joshi,Delhi,P007,Pen Set,Stationery,2,150,0.15,Card
+O0089,2025-08-07,C093,Amit Desai,DELHI,P010,Headphones,Electronics,2,2500,0.0,UPI
+O0064,2025-01-02,C027,Rohan Joshi,Mumbai,P004,Office Chair, furniture ,10,7500,0.15,UPI
+O0849,2025-11-20,C053,Amit Sharma,Delhi,P002,Mouse,Electronics,4,650,0.0,Cash
+O0894,2025-08-27,C035,Karan Gupta,Bengaluru,P001,Laptop,Electronics,9,55000,0.1,Cash
+O0140,2025-10-23,C078,Anjali Joshi,Delhi,P009,Jeans,Clothing,2,1800,0.0,Cash
+O0604,2025-12-30,C009,Vijay Sharma,Nashik,P005,Desk,Furniture,3,12000,0.05,Card
+O0621,2025-10-02,C059,Vijay Sharma,Nashik,P007,Pen Set,Stationery,10,150,0.0,Cash
+O0543,2025-03-28,C038,Anjali Gupta,Delhi,P002,Mouse,Electronics,2,650,0.0,UPI
+O0495,2025-03-29,C060,Pooja Sharma,Bengaluru,P008,T-Shirt,Clothing,3,650,0.1,Card
+O0590,2025-01-11,C008,Anjali Sharma,Delhi,P001,Laptop,Electronics,2,55000,0.1,Cash
+O0110,2025-10-07,C054,Sneha Sharma,Nashik,P006,Notebook,Stationery,7,80,0.0,UPI
+O0963,2025-06-29,C003,Amit Sharma,Delhi,P005,Desk,Furniture,10,12000,0.05,UPI
+O0248,2025-06-01,C012,Priya Patil,Mumbai,P003,Keyboard,Electronics,9,1500,0.0,UPI
+O0923,2025-02-02,C045,Karan Desai,Bengaluru,P006,Notebook,Stationery,7,80,0.0,Cash
+O0698,2025-01-21,C086,Neha Gupta,Pune,P002,Mouse,Electronics,6,650,0.05,UPI
+O0487,2025-11-07,C095,Karan Desai,Bengaluru,P007,Pen Set,Stationery,4,150,0.05,Cash
+O0137,2025-08-31,C011,Rahul Patil,Pune,P001,Laptop,Electronics,10,55000,0.0,Card
+O0933,2025-11-07,C063,Amit Patil,Delhi,P006,Notebook,Stationery,4,80,0.1,Cash
+O0689,2025-01-04,C043,Amit Desai,Delhi,P006,Notebook,Stationery,10,80,0.1,Card
+O0759,2025-01-17,C087,Rohan Gupta,Mumbai,P006,Notebook,Stationery,1,80,0.0,Card
+O0159,2025-02-04,C028,Anjali Joshi,Delhi,P010,Headphones,Electronics,4,2500,0.1,Card
+O0494,2025-12-03,C048,Anjali Desai,Delhi,P006,Notebook,Stationery,5,80,0.15,UPI
+O0502,2025-08-18,C043,Amit Desai,Delhi,P006,Notebook,Stationery,9,80,0.05,Card
+O0683,2025-12-17,C045,Karan Desai,BENGALURU,P004,Office Chair,Furniture,6,7500,0.1,UPI
+O0974,2025-10-12,C071,Rahul Joshi,Pune,P003,Keyboard, electronics ,-2,1500,0.1,UPI
+O0257,2025-09-15,C012,Priya Patil,Mumbai,P002,Mouse,Electronics,7,650,0.05,UPI
+O0735,2025-04-05,C090,Pooja Gupta,Bengaluru,P003,Keyboard,Electronics,2,1500,0.05,UPI
+O0858,2025-08-22,C056,Neha Sharma,Pune,P007,Pen Set,Stationery,8,150,0.05,Cash
+O0960,2025-05-01,C041,Rahul Desai,Pune,P002,Mouse, electronics ,6,650,0.1,UPI
+O0618,2025-12-11,C091,Rahul Desai,Pune,P003,Keyboard,Electronics,6,1500,0.0,Cash
+O0984,2025-12-06,,Anjali Gupta,Delhi,P007,Pen Set,Stationery,2,150,0.0,Cash
+O0902,2025-07-24,C082,Priya Gupta,Mumbai,P008,T-Shirt,Clothing,8,650,0.0,Card
+O0211,2025-06-12,C093,Amit Desai,Delhi,P003,Keyboard, electronics ,9,1500,0.0,UPI
+O0169,2025-04-09,C053,Amit Sharma,Delhi,P008,T-Shirt, clothing ,8,650,0.0,UPI
+O0940,2025-04-03,C060,Pooja Sharma,Bengaluru,P008,T-Shirt,Clothing,5,650,0.0,Cash
+O0441,2025-03-16,C050,Pooja Desai,BENGALURU,P003,Keyboard,Electronics,5,1500,0.05,UPI
+O0023,2025-10-18,C056,Neha Sharma,PUNE,P001,Laptop,Electronics,4,55000,0.1,UPI
+O0546,2025-08-27,C042,Priya Desai,Mumbai,P002,Mouse,Electronics,5,650,0.0,Cash
+O0056,2025-04-24,C038,Anjali Gupta,DELHI,P006,Notebook,Stationery,9,80,0.05,Cash
+O0121,2025-11-05,C094,Sneha Desai,Nashik,P002,Mouse,Electronics,2,650,0.15,UPI
+O0617,2025-04-16,C042,Priya Desai,MUMBAI,P004,Office Chair, furniture ,8,7500,0.0,UPI
+O0026,2025-12-01,C029,Vijay Joshi,Nashik,P009,Jeans,Clothing,3,1800,0.05,Card
+O0073,2025-06-08,C014,Sneha Patil,Nashik,P009,Jeans,Clothing,2,1800,0.1,Cash
+O0533,2025-09-28,C020,Pooja Patil,Bengaluru,P007,Pen Set, stationery ,2,150,0.0,Cash
+O0045,2025-06-13,C059,Vijay Sharma,NASHIK,P010,Headphones,Electronics,4,2500,0.1,Card
+O0297,2025-04-23,C017,Rohan Patil,Mumbai,P004,Office Chair,Furniture,7,7500,0.0,Card
+O0200,2025-09-18,C064,Sneha Patil,Nashik,P006,Notebook,Stationery,10,80,0.15,Card
+O0754,2025-12-28,C043,Amit Desai,Delhi,P008,T-Shirt,Clothing,7,650,0.1,Cash
+O0794,2025-12-20,C070,Pooja Patil,Bengaluru,P005,Desk,Furniture,9,12000,0.0,UPI
+O0486,2025-06-22,C010,Pooja Sharma,Bengaluru,P002,Mouse,Electronics,3,650,0.05,Card
+O0210,2025-03-23,C009,Vijay Sharma,NASHIK,P007,Pen Set,Stationery,6,150,0.1,Cash
+O0266,2025-05-20,C035,Karan Gupta,Bengaluru,P008,T-Shirt,Clothing,1,650,0.1,UPI
+O0378,2025-02-08,C052,Priya Sharma,Mumbai,P001,Laptop,Electronics,1,55000,0.1,Cash
+O0895,2025-02-01,C016,Neha Patil,Pune,P003,Keyboard,Electronics,6,1500,0.1,UPI
+O0789,2025-12-02,C067,Rohan Patil,Mumbai,P002,Mouse,Electronics,7,650,0.15,UPI
+O0529,2025-08-18,C061,Rahul Patil,PUNE,P009,Jeans,Clothing,10,1800,0.05,Card
+O0452,2025-09-24,C031,Rahul Gupta,PUNE,P008,T-Shirt,Clothing,9,650,0.0,UPI
+O0596,2025-09-09,C085,Karan Gupta,Bengaluru,P008,T-Shirt, clothing ,4,650,0.15,Cash
+O0746,2025-06-28,C088,Anjali Gupta,Delhi,P005,Desk,Furniture,2,12000,0.15,UPI
+O0966,2025-05-24,C009,Vijay Sharma,Nashik,P008,T-Shirt,Clothing,10,650,0.05,UPI
+O0527,2025-09-01,C100,Pooja Desai,Bengaluru,P008,T-Shirt,Clothing,9,650,0.0,Cash
+O0307,2025-03-23,C031,Rahul Gupta,Pune,P010,Headphones,Electronics,6,2500,0.05,UPI
+O0320,2025-04-14,C052,Priya Sharma,MUMBAI,P004,Office Chair,Furniture,5,7500,0.05,Card
+O0061,2025-03-23,C090,Pooja Gupta,Bengaluru,P009,Jeans,Clothing,9,1800,0.0,Card
+O0483,2025-04-06,C092,Priya Desai,Mumbai,P004,Office Chair,Furniture,6,7500,0.1,Card
+O0855,2025-04-01,C075,Karan Joshi,Bengaluru,P002,Mouse, electronics ,6,650,0.1,Card
+O0616,2025-03-13,C063,Amit Patil,Delhi,P005,Desk,Furniture,4,12000,0.05,Card
+O0542,2025-02-21,C009,Vijay Sharma,Nashik,P008,T-Shirt,Clothing,4,650,0.05,Cash
+O0429,2025-10-20,C093,Amit Desai,Delhi,P004,Office Chair,Furniture,10,7500,0.1,Card
+O0185,2025-03-31,C019,Vijay Patil,Nashik,P004,Office Chair,Furniture,10,7500,0.15,UPI
+O0882,2025-04-07,C087,Rohan Gupta,Mumbai,P003,Keyboard,Electronics,3,1500,0.15,Cash
+O0983,2025-07-16,,Amit Gupta,Delhi,P002,Mouse,Electronics,8,650,0.0,Cash
+O0600,2025-05-04,C029,Vijay Joshi,Nashik,P003,Keyboard,Electronics,6,1500,0.05,Card
+O0907,2025-06-04,C002,Priya Sharma,Mumbai,P005,Desk,Furniture,6,12000,0.1,Card
+O0779,2025-02-04,C043,Amit Desai,Delhi,P008,T-Shirt,Clothing,7,650,0.0,Cash
+O0262,2025-11-28,C061,Rahul Patil,Pune,P010,Headphones,Electronics,10,2500,0.0,Card
+O0343,2025-09-18,C095,Karan Desai,Bengaluru,P004,Office Chair,Furniture,4,7500,0.1,Cash
+O0523,2025-09-17,C009,Vijay Sharma,Nashik,P008,T-Shirt,Clothing,1,650,0.1,Card
+O0238,2025-04-04,C068,Anjali Patil,Delhi,P006,Notebook,Stationery,9,80,0.1,Cash
+O0111,2025-01-13,C074,Sneha Joshi,NASHIK,P002,Mouse,Electronics,3,650,0.1,Cash
+O0498,2025-09-20,C083,Amit Gupta,Delhi,P009,Jeans, clothing ,7,1800,0.1,Cash
+O0517,2025-03-08,C032,Priya Gupta,Mumbai,P002,Mouse,Electronics,3,650,0.05,UPI
+O0362,2025-12-08,C085,Karan Gupta,Bengaluru,P004,Office Chair,Furniture,10,7500,0.0,Cash
+O0430,2025-04-09,C033,Amit Gupta,DELHI,P008,T-Shirt,Clothing,5,650,0.15,Card
+O0014,2025-12-10,C067,Rohan Patil,Mumbai,P006,Notebook,Stationery,5,80,0.0,Cash
+O0278,2025-07-11,C056,Neha Sharma,Pune,P002,Mouse,Electronics,4,650,0.15,Cash
+O0261,2025-04-01,C026,Neha Joshi,Pune,P003,Keyboard,Electronics,10,1500,0.1,Card
+O0833,2025-08-23,C056,Neha Sharma,Pune,P010,Headphones,Electronics,3,2500,0.1,Cash
+O0797,2025-02-08,C075,Karan Joshi,Bengaluru,P004,Office Chair,Furniture,1,7500,0.15,Card
+O0645,2025-07-10,C078,Anjali Joshi,Delhi,P007,Pen Set, stationery ,9,150,0.0,Cash
+O0405,2025-02-27,C057,Rohan Sharma,Mumbai,P004,Office Chair,Furniture,4,7500,0.15,UPI
+O0843,2025-01-19,C092,Priya Desai,Mumbai,P010,Headphones,Electronics,10,2500,0.15,Cash
+O0836,2025-08-07,C006,Neha Sharma,Pune,P009,Jeans,Clothing,10,1800,0.1,Cash
+O0138,2025-08-16,C066,Neha Patil,Pune,P002,Mouse,Electronics,1,650,0.1,Cash
+O0535,2025-12-31,C068,Anjali Patil,Delhi,P003,Keyboard,Electronics,9,1500,0.05,UPI
+O0496,2025-08-07,C006,Neha Sharma,PUNE,P007,Pen Set,Stationery,10,150,0.0,Card
+O0245,2025-08-20,C012,Priya Patil,Mumbai,P009,Jeans,Clothing,4,1800,0.15,UPI
+O0771,2025-10-29,C100,Pooja Desai,BENGALURU,P007,Pen Set, stationery ,1,150,0.05,Card
+O0531,2025-09-30,C020,Pooja Patil,Bengaluru,P003,Keyboard,Electronics,1,1500,0.1,Cash
+O0573,2025-03-27,C034,Sneha Gupta,NASHIK,P003,Keyboard,Electronics,7,1500,0.05,Card
+O0828,2025-12-11,C024,Sneha Joshi,Nashik,P010,Headphones,Electronics,2,2500,0.0,Card
+O0412,2025-01-10,C068,Anjali Patil,Delhi,P004,Office Chair,Furniture,3,7500,0.15,UPI
+O0717,2025-01-14,C078,Anjali Joshi,Delhi,P005,Desk,Furniture,1,12000,0.05,Card
+O0437,2025-08-28,C006,Neha Sharma,Pune,P010,Headphones,Electronics,10,2500,0.15,Card
+O0860,2025-12-06,C086,Neha Gupta,Pune,P009,Jeans,Clothing,2,1800,0.0,Cash
+O0809,2025-12-05,C091,Rahul Desai,Pune,P002,Mouse,Electronics,8,650,0.0,UPI
+O0372,2025-04-16,C094,Sneha Desai,Nashik,P009,Jeans, clothing ,10,1800,0.1,UPI
+O0079,2025-09-27,C094,Sneha Desai,Nashik,P002,Mouse,Electronics,9,650,0.05,Card
+O0030,2025-09-19,C047,Rohan Desai,Mumbai,P007,Pen Set,Stationery,2,150,0.15,Card
+O0381,2025-04-29,C036,Neha Gupta,Pune,P008,T-Shirt,Clothing,8,650,0.1,Cash
+O0281,2025-01-13,C002,Priya Sharma,Mumbai,P010,Headphones, electronics ,8,2500,0.05,Card
+O0300,2025-12-23,C021,Rahul Joshi,Pune,P005,Desk,Furniture,2,12000,0.05,Card
+O0663,2025-02-04,C026,Neha Joshi,Pune,P002,Mouse,Electronics,7,650,0.1,Cash
+O0656,2025-09-14,C008,Anjali Sharma,Delhi,P008,T-Shirt,Clothing,8,650,0.0,Cash
+O0310,2025-05-17,C086,Neha Gupta,Pune,P002,Mouse,Electronics,6,650,0.1,Cash
+O0166,2025-03-13,C055,Karan Sharma,BENGALURU,P004,Office Chair,Furniture,5,7500,0.1,Card
+O0579,2025-03-23,C087,Rohan Gupta,Mumbai,P006,Notebook,Stationery,8,80,0.1,Cash
+O0179,2025-09-04,C002,Priya Sharma,Mumbai,P004,Office Chair,Furniture,3,7500,0.15,Card
+O0003,2025-09-19,C077,Rohan Joshi,Mumbai,P008,T-Shirt,Clothing,8,650,0.1,UPI
+O0066,2025-05-15,C018,Anjali Patil,Delhi,P008,T-Shirt,Clothing,6,650,0.1,Cash
+O0142,2025-10-27,C006,Neha Sharma,Pune,P002,Mouse,Electronics,7,650,0.15,Cash
+O0468,2025-03-04,C007,Rohan Sharma,Mumbai,P010,Headphones,Electronics,10,2500,0.05,UPI
+O0389,2025-01-24,C015,Karan Patil,Bengaluru,P001,Laptop,Electronics,9,55000,0.05,Cash
+O0850,2025-08-13,C018,Anjali Patil,Delhi,P005,Desk,Furniture,4,12000,0.15,UPI
+O0426,2025-03-21,C033,Amit Gupta,Delhi,P007,Pen Set,Stationery,2,150,0.15,UPI
+O0334,2025-11-17,C029,Vijay Joshi,Nashik,P003,Keyboard,Electronics,1,1500,0.05,Card
+O0685,2025-02-07,C046,Neha Desai,Pune,P001,Laptop,Electronics,9,55000,0.1,UPI
+O0888,2025-11-30,C040,Pooja Gupta,Bengaluru,P007,Pen Set,Stationery,4,150,0.1,UPI
+O0424,2025-04-16,C050,Pooja Desai,Bengaluru,P006,Notebook,Stationery,10,80,0.15,Card
+O0973,2025-04-04,C025,Karan Joshi,Bengaluru,P009,Jeans,Clothing,-2,1800,0.15,UPI
+O0222,2025-09-04,C009,Vijay Sharma,Nashik,P007,Pen Set,Stationery,4,150,0.05,Cash
+O0276,2025-01-19,C002,Priya Sharma,MUMBAI,P002,Mouse,Electronics,6,650,0.0,UPI
+O0236,2025-04-02,C057,Rohan Sharma,Mumbai,P001,Laptop,Electronics,8,55000,0.1,Cash
+O0328,2025-10-26,C082,Priya Gupta,Mumbai,P002,Mouse,Electronics,8,650,0.05,Card
+O0193,2025-04-22,C091,Rahul Desai,Pune,P005,Desk,Furniture,6,12000,0.0,Cash
+O0530,2025-08-13,C056,Neha Sharma,Pune,P010,Headphones,Electronics,3,2500,0.0,UPI
+O0050,2025-11-07,C053,Amit Sharma,Delhi,P006,Notebook, stationery ,5,80,0.05,UPI
+O0991,2025-03-14,C047,Rohan Desai,MUMBAI,P003,Keyboard,Electronics,0,1500,0.05,UPI
+O0003,2025-09-19,C077,Rohan Joshi,Mumbai,P008,T-Shirt,Clothing,8,650,0.1,UPI
+O0941,2025-09-04,C029,Vijay Joshi,Nashik,P008,T-Shirt,Clothing,7,650,0.1,UPI
+O0788,2025-04-17,C006,Neha Sharma,Pune,P010,Headphones,Electronics,5,2500,0.0,Cash
+O0927,2025-07-12,C026,Neha Joshi,Pune,P002,Mouse,Electronics,2,650,0.05,UPI
+O0250,2025-07-21,C044,Sneha Desai,Nashik,P005,Desk,Furniture,8,12000,0.05,Cash
+O0553,2025-05-28,C023,Amit Joshi,Delhi,P010,Headphones,Electronics,9,2500,0.1,Card
+O0950,2025-01-28,C007,Rohan Sharma,Mumbai,P006,Notebook,Stationery,8,80,0.1,Card
+O0022,2025-07-29,C077,Rohan Joshi,Mumbai,P001,Laptop, electronics ,7,55000,0.1,Card
+O0095,2025-03-25,C024,Sneha Joshi,Nashik,P009,Jeans,Clothing,3,1800,0.1,Card
+O0034,2025-05-14,C097,Rohan Desai,MUMBAI,P004,Office Chair,Furniture,10,7500,0.05,Cash
+O0260,2025-11-24,C017,Rohan Patil,Mumbai,P005,Desk, furniture ,8,12000,0.15,Cash
+O0205,2025-02-09,C097,Rohan Desai,Mumbai,P005,Desk,Furniture,10,12000,0.0,UPI
+O0347,2025-04-05,C045,Karan Desai,Bengaluru,P005,Desk,Furniture,2,12000,0.15,UPI
+O0594,2025-01-25,C047,Rohan Desai,Mumbai,P002,Mouse,Electronics,2,650,0.05,Cash
+O0329,2025-10-30,C016,Neha Patil,Pune,P009,Jeans,Clothing,10,1800,0.1,Card
+O0078,2025-01-03,C042,Priya Desai,MUMBAI,P008,T-Shirt, clothing ,10,650,0.0,Card
+O0085,2025-07-13,C046,Neha Desai,Pune,P003,Keyboard, electronics ,3,1500,0.05,UPI
+O0006,2025-02-03,C023,Amit Joshi,Delhi,P005,Desk,Furniture,6,12000,0.15,UPI
+O0083,2025-04-16,C061,Rahul Patil,Pune,P008,T-Shirt,Clothing,5,650,0.0,Card
+O0371,2025-01-10,C016,Neha Patil,Pune,P010,Headphones,Electronics,5,2500,0.05,Card
+O0937,2025-11-26,C019,Vijay Patil,Nashik,P008,T-Shirt,Clothing,2,650,0.0,UPI
+O0896,2025-05-12,C074,Sneha Joshi,Nashik,P008,T-Shirt,Clothing,3,650,0.1,Cash
+O0536,2025-05-05,C028,Anjali Joshi,Delhi,P010,Headphones,Electronics,10,2500,0.1,UPI
+O0383,2025-09-18,C075,Karan Joshi,Bengaluru,P003,Keyboard,Electronics,9,1500,0.0,Card
+O0719,2025-07-09,C061,Rahul Patil,Pune,P009,Jeans,Clothing,9,1800,0.05,UPI
+O0299,2025-08-02,C076,Neha Joshi,Pune,P005,Desk,Furniture,9,12000,0.05,UPI
+O0006,2025-02-03,C023,Amit Joshi,Delhi,P005,Desk,Furniture,6,12000,0.15,UPI
+O0431,2025-04-17,C047,Rohan Desai,Mumbai,P004,Office Chair,Furniture,7,7500,0.05,Card
+O0605,2025-10-09,C075,Karan Joshi,Bengaluru,P009,Jeans,Clothing,3,1800,0.15,Cash
+O0098,2025-05-28,C006,Neha Sharma,Pune,P002,Mouse,Electronics,10,650,0.1,UPI
+O0287,2025-05-31,C038,Anjali Gupta,DELHI,P007,Pen Set,Stationery,6,150,0.0,Cash
+O0382,2025-12-08,C083,Amit Gupta,Delhi,P010,Headphones,Electronics,5,2500,0.05,UPI
+O0891,2025-07-26,C062,Priya Patil,Mumbai,P004,Office Chair,Furniture,5,7500,0.05,Card
+O0282,2025-12-09,C041,Rahul Desai,Pune,P005,Desk,Furniture,1,12000,0.15,Cash
+O0267,2025-11-05,C073,Amit Joshi,Delhi,P007,Pen Set, stationery ,8,150,0.05,Cash
+O0449,2025-09-24,C099,Vijay Desai,Nashik,P007,Pen Set, stationery ,7,150,0.15,Card
+O0708,2025-05-09,C004,Sneha Sharma,Nashik,P009,Jeans, clothing ,3,1800,0.05,UPI
+O0324,2025-03-02,C021,Rahul Joshi,Pune,P010,Headphones,Electronics,3,2500,0.15,UPI
+O0409,2025-11-03,C018,Anjali Patil,Delhi,P008,T-Shirt,Clothing,9,650,0.0,Card
+O0899,2025-03-07,C088,Anjali Gupta,Delhi,P005,Desk,Furniture,2,12000,0.15,Cash
+O0539,2025-11-03,C084,Sneha Gupta,Nashik,P008,T-Shirt,Clothing,3,650,0.1,UPI
+O0119,2025-09-05,C047,Rohan Desai,Mumbai,P005,Desk,Furniture,6,12000,0.1,Cash
+O0694,2025-05-28,C004,Sneha Sharma,NASHIK,P002,Mouse, electronics ,4,650,0.1,UPI
+O0251,2025-03-25,C027,Rohan Joshi,Mumbai,P006,Notebook,Stationery,4,80,0.1,UPI
+O0665,2025-04-24,C034,Sneha Gupta,Nashik,P009,Jeans,Clothing,1,1800,0.05,Card
+O0667,2025-09-24,C085,Karan Gupta,Bengaluru,P001,Laptop,Electronics,6,55000,0.05,Cash
+O0010,2025-07-19,C005,Karan Sharma,Bengaluru,P005,Desk,Furniture,2,12000,0.1,Cash
+O0197,2025-04-05,C020,Pooja Patil,Bengaluru,P004,Office Chair, furniture ,1,7500,0.1,Cash
+O0713,2025-01-13,C032,Priya Gupta,Mumbai,P010,Headphones,Electronics,8,2500,0.0,Cash
+O0082,2025-10-07,C054,Sneha Sharma,Nashik,P004,Office Chair,Furniture,7,7500,0.15,Cash
+O0584,2025-01-23,C045,Karan Desai,BENGALURU,P002,Mouse,Electronics,7,650,0.05,UPI
+O0508,2025-03-11,C053,Amit Sharma,Delhi,P004,Office Chair,Furniture,9,7500,0.1,Cash
+O0669,2025-05-09,C012,Priya Patil,Mumbai,P002,Mouse,Electronics,9,650,0.1,Card
+O0240,2025-06-05,C011,Rahul Patil,Pune,P004,Office Chair,Furniture,7,7500,0.05,Cash
+O0313,2025-05-30,C095,Karan Desai,Bengaluru,P007,Pen Set,Stationery,2,150,0.0,Cash
+O0212,2025-12-14,C038,Anjali Gupta,Delhi,P001,Laptop,Electronics,1,55000,0.05,UPI
+O0862,2025-05-09,C020,Pooja Patil,Bengaluru,P008,T-Shirt, clothing ,1,650,0.1,Card
+O0021,2025-08-27,C067,Rohan Patil,Mumbai,P005,Desk,Furniture,5,12000,0.15,Card
+O0480,2025-08-31,C052,Priya Sharma,Mumbai,P004,Office Chair,Furniture,10,7500,0.15,Cash
+O0228,2025-07-22,C021,Rahul Joshi,Pune,P004,Office Chair,Furniture,1,7500,0.05,Card
+O0911,2025-09-16,C001,Rahul Sharma,Pune,P009,Jeans, clothing ,3,1800,0.0,Card
+O0363,2025-03-27,C077,Rohan Joshi,Mumbai,P010,Headphones,Electronics,8,2500,0.0,Card
+O0968,2025-04-23,C094,Sneha Desai,Nashik,P005,Desk,Furniture,2,12000,0.05,Cash
+O0178,2025-10-02,C071,Rahul Joshi,Pune,P002,Mouse,Electronics,4,650,0.15,Card
+O0885,2025-05-24,C082,Priya Gupta,Mumbai,P003,Keyboard,Electronics,8,1500,0.0,Card
+O0939,2025-06-23,C003,Amit Sharma,Delhi,P005,Desk, furniture ,6,12000,0.1,UPI
+O0500,2025-04-21,C064,Sneha Patil,Nashik,P008,T-Shirt,Clothing,4,650,0.05,Card
+O0680,2025-12-24,C003,Amit Sharma,Delhi,P004,Office Chair, furniture ,7,7500,0.0,Cash
+O0484,2025-07-05,C021,Rahul Joshi,Pune,P008,T-Shirt, clothing ,9,650,0.15,Card
+O0008,2025-01-25,C036,Neha Gupta,Pune,P008,T-Shirt, clothing ,10,650,0.05,Cash
+O0156,2025-04-04,C070,Pooja Patil,Bengaluru,P006,Notebook,Stationery,7,80,0.05,Cash
+O0558,2025-07-16,C062,Priya Patil,Mumbai,P001,Laptop,Electronics,8,55000,0.1,UPI
+O0666,2025-02-21,C076,Neha Joshi,Pune,P008,T-Shirt, clothing ,3,650,0.1,Card
+O0514,2025-06-10,C045,Karan Desai,Bengaluru,P003,Keyboard,Electronics,9,1500,0.05,UPI
+O0425,2025-10-18,C040,Pooja Gupta,Bengaluru,P009,Jeans,Clothing,6,1800,0.05,UPI
+O0800,2025-07-03,C019,Vijay Patil,Nashik,P004,Office Chair,Furniture,2,7500,0.05,Card
+O0585,2025-11-02,C089,Vijay Gupta,Nashik,P001,Laptop,Electronics,9,55000,0.0,Card
+O0358,2025-05-13,C062,Priya Patil,Mumbai,P010,Headphones, electronics ,5,2500,0.0,Cash
+O0597,2025-11-18,C086,Neha Gupta,Pune,P007,Pen Set,Stationery,1,150,0.15,Cash
+O0959,2025-11-18,C012,Priya Patil,Mumbai,P010,Headphones,Electronics,3,2500,0.0,UPI
+O0586,2025-02-16,C058,Anjali Sharma,Delhi,P010,Headphones,Electronics,2,2500,0.05,Cash
+O0446,2025-11-07,C086,Neha Gupta,Pune,P008,T-Shirt,Clothing,2,650,0.15,Card
+O0852,2025-04-29,C096,Neha Desai,Pune,P008,T-Shirt,Clothing,3,650,0.1,Cash
+O0602,2025-08-14,C070,Pooja Patil,Bengaluru,P004,Office Chair,Furniture,7,7500,0.1,Cash
+O0729,2025-07-23,C053,Amit Sharma,Delhi,P010,Headphones, electronics ,2,2500,0.0,Cash
+O0479,2025-04-14,C021,Rahul Joshi,Pune,P009,Jeans,Clothing,10,1800,0.15,UPI
+O0897,2025-06-27,C026,Neha Joshi,Pune,P002,Mouse, electronics ,6,650,0.0,Cash
+O0229,2025-11-18,C064,Sneha Patil,Nashik,P010,Headphones,Electronics,4,2500,0.05,Card
+O0867,2025-07-27,C095,Karan Desai,Bengaluru,P010,Headphones,Electronics,10,2500,0.05,Card
+O0750,2025-05-01,C063,Amit Patil,Delhi,P004,Office Chair, furniture ,4,7500,0.0,Card
+O0213,2025-10-06,C068,Anjali Patil,Delhi,P010,Headphones,Electronics,8,2500,0.1,Cash
+O0080,2025-11-06,C079,Vijay Joshi,Nashik,P007,Pen Set,Stationery,1,150,0.1,UPI
+O0149,2025-02-06,C028,Anjali Joshi,Delhi,P001,Laptop,Electronics,8,55000,0.1,Cash
+O0303,2025-11-19,C050,Pooja Desai,Bengaluru,P007,Pen Set,Stationery,2,150,0.0,UPI
+O0799,2025-03-13,C060,Pooja Sharma,Bengaluru,P004,Office Chair, furniture ,10,7500,0.15,UPI
+O0634,2025-12-03,C006,Neha Sharma,Pune,P001,Laptop,Electronics,6,55000,0.15,UPI
+O0524,2025-06-29,C050,Pooja Desai,Bengaluru,P005,Desk,Furniture,5,12000,0.05,Card
+O0366,2025-04-15,C041,Rahul Desai,Pune,P004,Office Chair,Furniture,3,7500,0.1,Cash
+O0044,2025-10-17,C059,Vijay Sharma,Nashik,P002,Mouse,Electronics,2,650,0.05,Cash
+O0847,2025-10-22,C002,Priya Sharma,Mumbai,P004,Office Chair,Furniture,6,7500,0.05,Card
+O0134,2025-01-05,C045,Karan Desai,Bengaluru,P004,Office Chair, furniture ,4,7500,0.1,Cash
+O0568,2025-05-24,C099,Vijay Desai,Nashik,P002,Mouse, electronics ,4,650,0.05,Card
+O0312,2025-01-12,C077,Rohan Joshi,Mumbai,P002,Mouse,Electronics,8,650,0.0,UPI
+O0627,2025-01-30,C055,Karan Sharma,Bengaluru,P007,Pen Set,Stationery,6,150,0.0,Card
+O0598,2025-10-02,C031,Rahul Gupta,Pune,P003,Keyboard,Electronics,3,1500,0.05,Cash
+O0811,2025-11-22,C083,Amit Gupta,Delhi,P001,Laptop,Electronics,8,55000,0.15,Card
+O0001,2025-08-27,C078,Anjali Joshi,DELHI,P001,Laptop, electronics ,5,55000,0.05,Cash
+O0317,2025-09-30,C088,Anjali Gupta,Delhi,P006,Notebook,Stationery,4,80,0.1,Card
+O0868,2025-07-10,C067,Rohan Patil,Mumbai,P009,Jeans,Clothing,5,1800,0.1,Cash
+O0955,2025-07-11,C032,Priya Gupta,Mumbai,P003,Keyboard,Electronics,2,1500,0.05,Card
+O0552,2025-01-09,C014,Sneha Patil,Nashik,P003,Keyboard,Electronics,10,1500,0.1,Card
+O0549,2025-05-28,C019,Vijay Patil,Nashik,P002,Mouse,Electronics,5,650,0.0,UPI
+O0948,2025-07-18,C044,Sneha Desai,Nashik,P004,Office Chair,Furniture,5,7500,0.15,UPI
+O0399,2025-06-15,C088,Anjali Gupta,Delhi,P010,Headphones,Electronics,2,2500,0.1,UPI
+O0173,2025-01-25,C032,Priya Gupta,Mumbai,P008,T-Shirt,Clothing,8,650,0.15,UPI
+O0126,2025-02-01,C015,Karan Patil,Bengaluru,P010,Headphones,Electronics,10,2500,0.1,Card
+O0423,2025-10-20,C018,Anjali Patil,Delhi,P010,Headphones,Electronics,10,2500,0.05,Card
+O0450,2025-02-16,C037,Rohan Gupta,Mumbai,P010,Headphones,Electronics,5,2500,0.0,UPI
+O0588,2025-04-17,C017,Rohan Patil,Mumbai,P009,Jeans,Clothing,3,1800,0.0,UPI
+O0926,2025-08-28,C036,Neha Gupta,Pune,P007,Pen Set,Stationery,7,150,0.1,Card
+O0091,2025-03-13,C006,Neha Sharma,Pune,P008,T-Shirt,Clothing,2,650,0.15,UPI
+O0964,2025-03-12,C013,Amit Patil,Delhi,P008,T-Shirt,Clothing,2,650,0.15,Cash
+O0182,2025-08-26,C100,Pooja Desai,Bengaluru,P009,Jeans,Clothing,2,1800,0.1,Card
+O0364,2025-09-13,C046,Neha Desai,PUNE,P007,Pen Set,Stationery,3,150,0.1,Card
+O0275,2025-05-06,C030,Pooja Joshi,Bengaluru,P002,Mouse,Electronics,7,650,0.15,Cash
+O0918,2025-07-14,C073,Amit Joshi,Delhi,P001,Laptop, electronics ,9,55000,0.0,UPI
+O0070,2025-12-20,C068,Anjali Patil,Delhi,P001,Laptop,Electronics,2,55000,0.05,Card
+O0292,2025-10-21,C038,Anjali Gupta,Delhi,P010,Headphones,Electronics,8,2500,0.15,Cash
+O0132,2025-07-18,C069,Vijay Patil,Nashik,P001,Laptop,Electronics,1,55000,0.0,Card
+O0301,2025-06-15,C047,Rohan Desai,Mumbai,P001,Laptop,Electronics,3,55000,0.0,UPI
+O0454,2025-08-17,C017,Rohan Patil,Mumbai,P006,Notebook,Stationery,7,80,0.0,Card
+O0327,2025-08-30,C054,Sneha Sharma,Nashik,P006,Notebook,Stationery,2,80,0.15,Cash
+O0145,2025-10-27,C070,Pooja Patil,Bengaluru,P009,Jeans,Clothing,9,1800,0.05,UPI
+O0545,2025-09-27,C065,Karan Patil,Bengaluru,P006,Notebook,Stationery,7,80,0.0,Cash
+O0961,2025-03-13,C017,Rohan Patil,Mumbai,P002,Mouse,Electronics,1,650,0.05,Card
+O0661,2025-08-28,C086,Neha Gupta,PUNE,P010,Headphones,Electronics,4,2500,0.0,Cash
+O0136,2025-09-07,C088,Anjali Gupta,Delhi,P001,Laptop,Electronics,3,55000,0.15,Cash
+O0436,2025-03-08,C093,Amit Desai,Delhi,P010,Headphones,Electronics,6,2500,0.0,Cash
+O0165,2025-08-14,C066,Neha Patil,Pune,P006,Notebook,Stationery,4,80,0.0,Cash
+O0029,2025-02-08,C003,Amit Sharma,Delhi,P004,Office Chair, furniture ,1,7500,0.15,Cash
+O0793,2025-03-19,C088,Anjali Gupta,DELHI,P009,Jeans,Clothing,7,1800,0.1,UPI
+O0194,2025-08-01,C035,Karan Gupta,Bengaluru,P004,Office Chair,Furniture,5,7500,0.15,Card
+O0753,2025-11-29,C091,Rahul Desai,Pune,P002,Mouse,Electronics,8,650,0.05,UPI
+O0658,2025-02-17,C097,Rohan Desai,Mumbai,P010,Headphones,Electronics,8,2500,0.0,Card
+O0818,2025-03-11,C073,Amit Joshi,Delhi,P007,Pen Set,Stationery,7,150,0.05,Cash
+O0170,2025-05-21,C084,Sneha Gupta,Nashik,P006,Notebook,Stationery,5,80,0.0,UPI
+O0760,2025-02-26,C022,Priya Joshi,MUMBAI,P008,T-Shirt,Clothing,9,650,0.15,Card
+O0141,2025-11-28,C066,Neha Patil,Pune,P003,Keyboard, electronics ,1,1500,0.0,UPI
+O0174,2025-09-15,C083,Amit Gupta,Delhi,P005,Desk,Furniture,9,12000,0.05,Card
+O0007,2025-04-12,C083,Amit Gupta,Delhi,P009,Jeans,Clothing,7,1800,0.0,Cash
+O0007,2025-04-12,C083,Amit Gupta,Delhi,P009,Jeans,Clothing,7,1800,0.0,Cash
+O0756,2025-09-15,C013,Amit Patil,Delhi,P001,Laptop,Electronics,8,55000,0.0,Card
+O0670,2025-04-09,C015,Karan Patil,Bengaluru,P003,Keyboard,Electronics,2,1500,0.0,Cash
+O0074,2025-12-22,C040,Pooja Gupta,Bengaluru,P001,Laptop,Electronics,4,55000,0.0,Card
+O0704,2025-02-10,C017,Rohan Patil,Mumbai,P006,Notebook,Stationery,6,80,0.15,Card
+O0443,2025-11-07,C038,Anjali Gupta,Delhi,P010,Headphones,Electronics,6,2500,0.0,UPI
+O0239,2025-06-21,C079,Vijay Joshi,Nashik,P003,Keyboard, electronics ,2,1500,0.0,Card
+O0146,2025-02-11,C021,Rahul Joshi,Pune,P005,Desk,Furniture,2,12000,0.1,Card
+O0814,2025-05-19,C076,Neha Joshi,Pune,P007,Pen Set,Stationery,10,150,0.05,UPI
+O0235,2025-05-07,C016,Neha Patil,Pune,P002,Mouse,Electronics,9,650,0.0,UPI
+O0221,2025-07-20,C028,Anjali Joshi,DELHI,P002,Mouse,Electronics,9,650,0.15,UPI
+O0507,2025-04-14,C016,Neha Patil,PUNE,P009,Jeans,Clothing,2,1800,0.05,UPI
+O0679,2025-02-05,C011,Rahul Patil,Pune,P008,T-Shirt,Clothing,8,650,0.15,Cash
+O0133,2025-06-07,C083,Amit Gupta,DELHI,P008,T-Shirt,Clothing,3,650,0.15,Card
+O0018,2025-10-18,C001,Rahul Sharma,Pune,P009,Jeans,Clothing,8,1800,0.15,Card
+O0751,2025-12-31,C054,Sneha Sharma,Nashik,P007,Pen Set,Stationery,8,150,0.0,Card
+O0676,2025-10-07,C040,Pooja Gupta,Bengaluru,P004,Office Chair,Furniture,9,7500,0.0,Card
+O0186,2025-03-12,C024,Sneha Joshi,Nashik,P007,Pen Set,Stationery,3,150,0.0,Card
+O0042,2025-10-15,C042,Priya Desai,Mumbai,P008,T-Shirt,Clothing,1,650,0.0,Card
+O0631,2025-02-08,C023,Amit Joshi,Delhi,P001,Laptop, electronics ,8,55000,0.15,Card
+O0109,2025-06-28,C085,Karan Gupta,Bengaluru,P010,Headphones,Electronics,7,2500,0.0,Cash
+O0654,2025-12-09,C062,Priya Patil,Mumbai,P001,Laptop,Electronics,7,55000,0.05,Card
+O0057,2025-03-15,C032,Priya Gupta,Mumbai,P010,Headphones, electronics ,10,2500,0.1,UPI
+O0434,2025-11-12,C039,Vijay Gupta,Nashik,P010,Headphones,Electronics,3,2500,0.15,Card
+O0785,2025-06-21,C024,Sneha Joshi,Nashik,P008,T-Shirt, clothing ,6,650,0.15,Card
+O0582,2025-06-11,C096,Neha Desai,Pune,P004,Office Chair, furniture ,8,7500,0.0,Card
+O0883,2025-12-03,C073,Amit Joshi,Delhi,P004,Office Chair, furniture ,8,7500,0.0,Card
+O0025,2025-01-13,C086,Neha Gupta,Pune,P010,Headphones,Electronics,3,2500,0.15,UPI
+O0817,2025-10-04,C059,Vijay Sharma,Nashik,P009,Jeans,Clothing,6,1800,0.05,Card
+O0786,2025-11-20,C080,Pooja Joshi,Bengaluru,P003,Keyboard,Electronics,5,1500,0.0,Card
+O0548,2025-06-01,C010,Pooja Sharma,Bengaluru,P010,Headphones,Electronics,5,2500,0.0,UPI
+O0639,2025-11-24,C016,Neha Patil,PUNE,P007,Pen Set,Stationery,3,150,0.15,Card
+O0715,2025-09-18,C077,Rohan Joshi,Mumbai,P002,Mouse, electronics ,9,650,0.15,UPI
+O0951,2025-04-12,C039,Vijay Gupta,Nashik,P007,Pen Set,Stationery,5,150,0.05,Cash
+O0339,2025-07-22,C035,Karan Gupta,Bengaluru,P006,Notebook,Stationery,2,80,0.0,Cash
+O0052,2025-04-26,C056,Neha Sharma,Pune,P004,Office Chair,Furniture,2,7500,0.1,Cash
+O0384,2025-04-08,C090,Pooja Gupta,Bengaluru,P003,Keyboard,Electronics,2,1500,0.1,Cash
+O0532,2025-01-22,C041,Rahul Desai,Pune,P008,T-Shirt,Clothing,9,650,0.0,Cash
+O0944,2025-02-17,C074,Sneha Joshi,Nashik,P006,Notebook,Stationery,3,80,0.15,Card
+O0653,2025-10-16,C056,Neha Sharma,Pune,P002,Mouse,Electronics,1,650,0.0,Cash
+O0265,2025-10-28,C032,Priya Gupta,MUMBAI,P007,Pen Set,Stationery,1,150,0.15,UPI
+O0848,2025-07-09,C044,Sneha Desai,NASHIK,P001,Laptop, electronics ,4,55000,0.15,UPI
+O0732,2025-05-03,C006,Neha Sharma,Pune,P003,Keyboard,Electronics,6,1500,0.0,Cash
+O0931,2025-09-16,C084,Sneha Gupta,Nashik,P006,Notebook,Stationery,1,80,0.05,Cash
+O0445,2025-03-29,C054,Sneha Sharma,Nashik,P003,Keyboard,Electronics,10,1500,0.0,Cash
+O0396,2025-01-23,C083,Amit Gupta,Delhi,P001,Laptop,Electronics,4,55000,0.1,Cash
+O0534,2025-12-03,C027,Rohan Joshi,Mumbai,P010,Headphones,Electronics,10,2500,0.15,UPI
+O0478,2025-02-01,C062,Priya Patil,Mumbai,P009,Jeans,Clothing,1,1800,0.05,UPI
+O0019,2025-04-12,C071,Rahul Joshi,Pune,P005,Desk,Furniture,8,12000,0.1,Card
+O0737,2025-09-18,C016,Neha Patil,Pune,P005,Desk,Furniture,2,12000,0.1,Cash
+O0515,2025-03-08,C037,Rohan Gupta,Mumbai,P004,Office Chair,Furniture,2,7500,0.0,Card
+O0981,2025-11-01,,Vijay Desai,Nashik,P002,Mouse, electronics ,3,650,0.0,Cash
+O0463,2025-07-18,C071,Rahul Joshi,PUNE,P003,Keyboard, electronics ,4,1500,0.1,Cash
+O0368,2025-06-15,C034,Sneha Gupta,Nashik,P001,Laptop,Electronics,8,55000,0.0,Cash
+O0084,2025-02-11,C043,Amit Desai,Delhi,P010,Headphones,Electronics,7,2500,0.15,Cash
+O0062,2025-01-09,C032,Priya Gupta,Mumbai,P005,Desk,Furniture,8,12000,0.05,Card
+O0017,2025-08-21,C069,Vijay Patil,Nashik,P003,Keyboard,Electronics,2,1500,0.15,UPI
+O0273,2025-06-01,C089,Vijay Gupta,Nashik,P001,Laptop,Electronics,6,55000,0.0,Card
+O0286,2025-11-18,C047,Rohan Desai,Mumbai,P004,Office Chair,Furniture,8,7500,0.1,Cash
+O0361,2025-05-28,C025,Karan Joshi,Bengaluru,P009,Jeans,Clothing,10,1800,0.15,Cash
+O0355,2025-04-23,C026,Neha Joshi,Pune,P008,T-Shirt,Clothing,7,650,0.0,UPI
+O0989,invalid-date,C026,Neha Joshi,Pune,P002,Mouse,Electronics,6,650,0.05,UPI
+O0279,2025-10-06,C073,Amit Joshi,Delhi,P006,Notebook,Stationery,6,80,0.05,Cash
+O0013,2025-09-08,C013,Amit Patil,Delhi,P005,Desk,Furniture,5,12000,0.05,UPI
+O0183,2025-04-30,C040,Pooja Gupta,Bengaluru,P009,Jeans, clothing ,1,1800,0.15,Cash
+O0369,2025-09-13,C014,Sneha Patil,Nashik,P003,Keyboard,Electronics,8,1500,0.1,UPI
+O0520,2025-08-18,C050,Pooja Desai,Bengaluru,P004,Office Chair,Furniture,7,7500,0.0,Cash
+O0636,2025-09-04,C045,Karan Desai,Bengaluru,P003,Keyboard,Electronics,5,1500,0.05,UPI
+O0224,2025-07-14,C041,Rahul Desai,Pune,P008,T-Shirt,Clothing,2,650,0.0,Card
+O0592,2025-04-23,C089,Vijay Gupta,Nashik,P005,Desk,Furniture,7,12000,0.05,Card
+O0914,2025-12-28,C058,Anjali Sharma,DELHI,P001,Laptop,Electronics,1,55000,0.05,Cash
+O0697,2025-06-17,C072,Priya Joshi,Mumbai,P004,Office Chair,Furniture,5,7500,0.1,Card
+O0733,2025-07-05,C007,Rohan Sharma,Mumbai,P001,Laptop,Electronics,6,55000,0.05,UPI
+O0466,2025-09-21,C016,Neha Patil,Pune,P010,Headphones,Electronics,6,2500,0.0,Cash
+O0603,2025-10-02,C008,Anjali Sharma,Delhi,P007,Pen Set, stationery ,5,150,0.0,Card
+O0629,2025-06-04,C034,Sneha Gupta,Nashik,P009,Jeans,Clothing,4,1800,0.1,UPI
+O0177,2025-06-04,C078,Anjali Joshi,DELHI,P005,Desk,Furniture,4,12000,0.15,Cash
+O0686,2025-02-25,C048,Anjali Desai,Delhi,P001,Laptop,Electronics,10,55000,0.05,Card
+O0893,2025-10-14,C048,Anjali Desai,Delhi,P002,Mouse,Electronics,9,650,0.1,Cash
+O0606,2025-01-14,C055,Karan Sharma,BENGALURU,P005,Desk,Furniture,8,12000,0.15,Card
+O0457,2025-06-29,C019,Vijay Patil,Nashik,P006,Notebook,Stationery,4,80,0.0,UPI
+O0537,2025-12-26,C043,Amit Desai,Delhi,P001,Laptop,Electronics,5,55000,0.1,UPI
+O0394,2025-08-25,C021,Rahul Joshi,Pune,P007,Pen Set,Stationery,8,150,0.15,UPI
+O0164,2025-08-04,C057,Rohan Sharma,Mumbai,P004,Office Chair,Furniture,8,7500,0.1,Card
+O0249,2025-04-11,C051,Rahul Sharma,Pune,P002,Mouse,Electronics,5,650,0.0,UPI
+O0835,2025-07-01,C096,Neha Desai,Pune,P008,T-Shirt,Clothing,9,650,0.1,UPI
+O0908,2025-04-02,C081,Rahul Gupta,Pune,P010,Headphones,Electronics,4,2500,0.1,Card
+O0690,2025-12-22,C098,Anjali Desai,Delhi,P010,Headphones,Electronics,3,2500,0.15,Card
+O0376,2025-03-30,C056,Neha Sharma,Pune,P006,Notebook,Stationery,6,80,0.05,Cash
+O0413,2025-02-08,C021,Rahul Joshi,Pune,P005,Desk,Furniture,5,12000,0.1,UPI
+O0075,2025-04-25,C067,Rohan Patil,Mumbai,P006,Notebook,Stationery,10,80,0.1,UPI
+O0114,2025-09-22,C094,Sneha Desai,Nashik,P006,Notebook,Stationery,2,80,0.15,Cash
+O0589,2025-05-19,C013,Amit Patil,Delhi,P002,Mouse, electronics ,1,650,0.0,Cash
+O0825,2025-05-16,C073,Amit Joshi,Delhi,P001,Laptop,Electronics,6,55000,0.05,Card
+O0391,2025-07-19,C040,Pooja Gupta,Bengaluru,P005,Desk,Furniture,8,12000,0.1,UPI
+O0105,2025-05-04,C024,Sneha Joshi,Nashik,P007,Pen Set,Stationery,4,150,0.1,Card
+O0115,2025-05-29,C081,Rahul Gupta,Pune,P002,Mouse,Electronics,6,650,0.05,Cash
+O0418,2025-01-19,C011,Rahul Patil,Pune,P008,T-Shirt,Clothing,2,650,0.05,Card
+O0971,2025-11-15,C071,Rahul Joshi,Pune,P007,Pen Set,Stationery,-2,150,0.1,Card
+O0458,2025-03-14,C095,Karan Desai,Bengaluru,P006,Notebook,Stationery,5,80,0.0,Cash
+O0410,2025-11-03,C048,Anjali Desai,Delhi,P009,Jeans,Clothing,10,1800,0.05,UPI
+O0093,2025-12-26,C032,Priya Gupta,Mumbai,P009,Jeans,Clothing,6,1800,0.1,Cash
+O0583,2025-12-05,C075,Karan Joshi,Bengaluru,P004,Office Chair,Furniture,6,7500,0.0,Card
+O0090,2025-06-16,C016,Neha Patil,Pune,P006,Notebook,Stationery,2,80,0.1,UPI
+O0337,2025-09-20,C073,Amit Joshi,Delhi,P005,Desk, furniture ,5,12000,0.05,Card
+O0016,2025-11-04,C081,Rahul Gupta,Pune,P005,Desk,Furniture,4,12000,0.15,UPI
+O0945,2025-03-15,C047,Rohan Desai,Mumbai,P006,Notebook,Stationery,9,80,0.15,Cash
+O0977,2025-05-05,C037,Rohan Gupta,Mumbai,P005,Desk,Furniture,7,-100,0.1,Card
+O0889,2025-07-25,C050,Pooja Desai,Bengaluru,P002,Mouse,Electronics,9,650,0.05,Cash
+O0626,2025-12-17,C080,Pooja Joshi,Bengaluru,P006,Notebook,Stationery,3,80,0.0,UPI
+O0614,2025-09-16,C074,Sneha Joshi,Nashik,P006,Notebook,Stationery,1,80,0.0,Card
+O0632,2025-12-23,C003,Amit Sharma,Delhi,P002,Mouse,Electronics,4,650,0.0,UPI
+O0012,2025-01-28,C038,Anjali Gupta,DELHI,P010,Headphones,Electronics,5,2500,0.15,UPI
+O0397,2025-12-27,C014,Sneha Patil,NASHIK,P009,Jeans,Clothing,7,1800,0.0,Card
+O0550,2025-03-19,C080,Pooja Joshi,Bengaluru,P002,Mouse,Electronics,10,650,0.1,Cash
+O0043,2025-08-30,C033,Amit Gupta,Delhi,P002,Mouse, electronics ,2,650,0.1,UPI
+O0168,2025-02-16,C089,Vijay Gupta,Nashik,P006,Notebook,Stationery,10,80,0.15,Card
+O0417,2025-01-12,C089,Vijay Gupta,Nashik,P009,Jeans,Clothing,10,1800,0.1,UPI
+O0778,2025-04-25,C038,Anjali Gupta,Delhi,P002,Mouse, electronics ,9,650,0.05,UPI
+O0427,2025-01-12,C087,Rohan Gupta,Mumbai,P008,T-Shirt,Clothing,6,650,0.1,Card
+O0905,2025-10-29,C025,Karan Joshi,Bengaluru,P004,Office Chair,Furniture,2,7500,0.0,Cash
+O0988,invalid-date,C097,Rohan Desai,Mumbai,P007,Pen Set, stationery ,2,150,0.1,Card
+O0705,2025-06-14,C018,Anjali Patil,DELHI,P008,T-Shirt,Clothing,7,650,0.05,UPI
+O0803,2025-09-30,C056,Neha Sharma,Pune,P006,Notebook,Stationery,3,80,0.15,UPI
+O0258,2025-03-26,C057,Rohan Sharma,Mumbai,P001,Laptop,Electronics,6,55000,0.1,Cash
+O0336,2025-02-25,C040,Pooja Gupta,Bengaluru,P005,Desk,Furniture,10,12000,0.1,UPI
+O0016,2025-11-04,C081,Rahul Gupta,Pune,P005,Desk,Furniture,4,12000,0.15,UPI
+O0650,2025-07-14,C093,Amit Desai,DELHI,P007,Pen Set,Stationery,1,150,0.05,Cash
+O0325,2025-02-27,C012,Priya Patil,Mumbai,P004,Office Chair,Furniture,10,7500,0.0,UPI
+O0874,2025-05-09,C091,Rahul Desai,Pune,P010,Headphones,Electronics,9,2500,0.15,Cash
+O0223,2025-07-14,C081,Rahul Gupta,Pune,P005,Desk,Furniture,10,12000,0.1,UPI
+O0180,2025-09-17,C017,Rohan Patil,Mumbai,P005,Desk,Furniture,2,12000,0.05,Cash
+O0011,2025-05-14,C075,Karan Joshi,Bengaluru,P010,Headphones,Electronics,10,2500,0.05,UPI
+O0522,2025-07-04,C091,Rahul Desai,Pune,P009,Jeans,Clothing,8,1800,0.05,Card
+O0023,2025-10-18,C056,Neha Sharma,PUNE,P001,Laptop,Electronics,4,55000,0.1,UPI
+O0357,2025-07-16,C003,Amit Sharma,Delhi,P006,Notebook,Stationery,5,80,0.1,Cash
+O0978,2025-11-30,C021,Rahul Joshi,Pune,P006,Notebook,Stationery,6,-100,0.1,Cash
+O0884,2025-01-25,C085,Karan Gupta,Bengaluru,P002,Mouse,Electronics,10,650,0.0,Card
+O0341,2025-09-30,C090,Pooja Gupta,Bengaluru,P003,Keyboard,Electronics,8,1500,0.05,Cash
+O0432,2025-12-21,C033,Amit Gupta,Delhi,P004,Office Chair,Furniture,4,7500,0.0,Card
+O0569,2025-01-26,C048,Anjali Desai,Delhi,P007,Pen Set,Stationery,10,150,0.0,UPI
+O0856,2025-06-23,C040,Pooja Gupta,Bengaluru,P004,Office Chair,Furniture,1,7500,0.1,UPI
+O0204,2025-08-26,C045,Karan Desai,Bengaluru,P009,Jeans, clothing ,6,1800,0.15,Card
+O0651,2025-07-05,C096,Neha Desai,Pune,P006,Notebook,Stationery,1,80,0.15,Cash
+O0094,2025-07-15,C086,Neha Gupta,Pune,P008,T-Shirt,Clothing,1,650,0.05,UPI
+O0576,2025-06-15,C006,Neha Sharma,Pune,P005,Desk,Furniture,4,12000,0.15,Cash
+O0069,2025-03-05,C002,Priya Sharma,Mumbai,P010,Headphones,Electronics,3,2500,0.05,UPI
+O0859,2025-02-27,C055,Karan Sharma,BENGALURU,P004,Office Chair,Furniture,7,7500,0.05,Cash
+O0285,2025-12-25,C086,Neha Gupta,Pune,P010,Headphones,Electronics,10,2500,0.0,UPI
+O0827,2025-12-02,C038,Anjali Gupta,Delhi,P002,Mouse, electronics ,10,650,0.05,Card
+O0435,2025-07-14,C076,Neha Joshi,Pune,P008,T-Shirt, clothing ,3,650,0.1,Cash
+O0154,2025-11-15,C064,Sneha Patil,Nashik,P003,Keyboard,Electronics,6,1500,0.05,UPI
+O0076,2025-07-02,C093,Amit Desai,Delhi,P010,Headphones,Electronics,1,2500,0.1,Card
+O0752,2025-04-07,C059,Vijay Sharma,Nashik,P003,Keyboard,Electronics,10,1500,0.05,Card
+O0447,2025-07-31,C088,Anjali Gupta,Delhi,P010,Headphones,Electronics,4,2500,0.0,UPI
+O0189,2025-05-29,C065,Karan Patil,Bengaluru,P006,Notebook,Stationery,7,80,0.15,Cash
+O0272,2025-05-22,C059,Vijay Sharma,Nashik,P006,Notebook,Stationery,2,80,0.1,Cash
+O0237,2025-11-11,C044,Sneha Desai,Nashik,P007,Pen Set,Stationery,5,150,0.15,Cash
+O0488,2025-06-04,C055,Karan Sharma,Bengaluru,P002,Mouse,Electronics,2,650,0.1,UPI
+O0560,2025-01-21,C045,Karan Desai,Bengaluru,P010,Headphones,Electronics,9,2500,0.0,Card
+O0118,2025-02-17,C018,Anjali Patil,Delhi,P002,Mouse,Electronics,6,650,0.0,Card
+O0965,2025-08-24,C062,Priya Patil,Mumbai,P006,Notebook,Stationery,7,80,0.1,Cash
+O0513,2025-08-01,C079,Vijay Joshi,Nashik,P003,Keyboard,Electronics,8,1500,0.0,Cash
+O0571,2025-08-08,C079,Vijay Joshi,Nashik,P006,Notebook,Stationery,4,80,0.1,Cash
+O0612,2025-06-05,C019,Vijay Patil,Nashik,P006,Notebook,Stationery,3,80,0.0,UPI
+O0127,2025-02-16,C039,Vijay Gupta,Nashik,P008,T-Shirt, clothing ,8,650,0.0,Card
+O0117,2025-01-19,C060,Pooja Sharma,Bengaluru,P008,T-Shirt,Clothing,1,650,0.1,Card
+O0474,2025-06-09,C098,Anjali Desai,DELHI,P003,Keyboard,Electronics,8,1500,0.15,Card
+O0714,2025-06-24,C085,Karan Gupta,Bengaluru,P008,T-Shirt,Clothing,9,650,0.0,Card
+O0058,2025-11-27,C052,Priya Sharma,Mumbai,P007,Pen Set,Stationery,3,150,0.15,Cash
+O0695,2025-06-18,C069,Vijay Patil,Nashik,P008,T-Shirt,Clothing,2,650,0.1,Cash
+O0935,2025-06-14,C007,Rohan Sharma,Mumbai,P007,Pen Set,Stationery,6,150,0.1,UPI
+O0370,2025-06-14,C040,Pooja Gupta,Bengaluru,P002,Mouse,Electronics,10,650,0.05,UPI
+O0269,2025-10-11,C013,Amit Patil,Delhi,P003,Keyboard,Electronics,2,1500,0.1,Cash
+O0047,2025-01-24,C079,Vijay Joshi,Nashik,P005,Desk,Furniture,1,12000,0.05,Card
+O0350,2025-12-10,C078,Anjali Joshi,Delhi,P002,Mouse,Electronics,9,650,0.15,UPI
+O0196,2025-05-23,C064,Sneha Patil,Nashik,P007,Pen Set,Stationery,2,150,0.0,Card
+O0103,2025-09-08,C039,Vijay Gupta,Nashik,P008,T-Shirt,Clothing,7,650,0.0,UPI
+O0954,2025-12-24,C046,Neha Desai,Pune,P001,Laptop,Electronics,5,55000,0.1,Card
+O0712,2025-01-17,C093,Amit Desai,Delhi,P004,Office Chair,Furniture,6,7500,0.15,Card
+O0758,2025-06-12,C062,Priya Patil,Mumbai,P010,Headphones,Electronics,8,2500,0.1,Cash
+O0264,2025-04-19,C061,Rahul Patil,Pune,P002,Mouse,Electronics,3,650,0.1,Card
+O0444,2025-06-08,C017,Rohan Patil,Mumbai,P007,Pen Set,Stationery,8,150,0.0,Card
+O0696,2025-07-04,C027,Rohan Joshi,Mumbai,P004,Office Chair,Furniture,4,7500,0.05,Card
+O0305,2025-02-08,C091,Rahul Desai,Pune,P008,T-Shirt,Clothing,10,650,0.1,Cash
+O0342,2025-10-02,C054,Sneha Sharma,NASHIK,P005,Desk,Furniture,7,12000,0.0,UPI
+O0619,2025-05-12,C085,Karan Gupta,Bengaluru,P005,Desk,Furniture,10,12000,0.15,UPI
+O0994,2025-03-05,C088,Anjali Gupta,Delhi,P007,Pen Set,Stationery,0,150,0.15,UPI
+O0150,2025-07-05,C062,Priya Patil,Mumbai,P008,T-Shirt,Clothing,1,650,0.0,Card
+O0125,2025-07-14,C037,Rohan Gupta,Mumbai,P008,T-Shirt,Clothing,4,650,0.05,UPI
+O0808,2025-10-02,C020,Pooja Patil,Bengaluru,P001,Laptop,Electronics,8,55000,0.15,UPI
+O0845,2025-07-12,C070,Pooja Patil,Bengaluru,P006,Notebook,Stationery,1,80,0.0,Cash
+O0051,2025-01-04,C083,Amit Gupta,Delhi,P004,Office Chair,Furniture,9,7500,0.1,UPI
+O0354,2025-10-08,C071,Rahul Joshi,Pune,P006,Notebook,Stationery,10,80,0.1,Card
+O0952,2025-07-15,C033,Amit Gupta,Delhi,P005,Desk,Furniture,8,12000,0.05,Cash
+O0143,2025-04-16,C024,Sneha Joshi,Nashik,P010,Headphones,Electronics,9,2500,0.0,UPI
+O0471,2025-02-16,C084,Sneha Gupta,Nashik,P006,Notebook,Stationery,10,80,0.1,Cash
+O0400,2025-12-12,C066,Neha Patil,Pune,P005,Desk, furniture ,3,12000,0.05,Cash
+O0821,2025-07-22,C088,Anjali Gupta,Delhi,P010,Headphones,Electronics,7,2500,0.05,UPI
+O0321,2025-10-29,C054,Sneha Sharma,Nashik,P004,Office Chair,Furniture,5,7500,0.05,UPI
+O0020,2025-01-14,C057,Rohan Sharma,Mumbai,P006,Notebook,Stationery,2,80,0.0,UPI
+O0972,2025-02-13,C068,Anjali Patil,Delhi,P002,Mouse,Electronics,-2,650,0.05,UPI
+O0812,2025-12-03,C033,Amit Gupta,Delhi,P005,Desk,Furniture,7,12000,0.0,Cash
+O0831,2025-03-10,C096,Neha Desai,Pune,P010,Headphones,Electronics,5,2500,0.0,UPI
+O0408,2025-08-07,C022,Priya Joshi,MUMBAI,P001,Laptop,Electronics,9,55000,0.15,Card
+O0538,2025-08-11,C078,Anjali Joshi,Delhi,P008,T-Shirt,Clothing,8,650,0.1,Card
+O0722,2025-01-18,C043,Amit Desai,Delhi,P009,Jeans, clothing ,9,1800,0.0,UPI
+O0039,2025-06-19,C018,Anjali Patil,Delhi,P006,Notebook,Stationery,9,80,0.0,Cash
+O0176,2025-07-03,C037,Rohan Gupta,Mumbai,P006,Notebook, stationery ,10,80,0.0,Cash
+O0246,2025-06-13,C070,Pooja Patil,Bengaluru,P009,Jeans, clothing ,3,1800,0.15,UPI
+O0851,2025-03-30,C055,Karan Sharma,Bengaluru,P006,Notebook,Stationery,5,80,0.0,Card
+O0688,2025-10-15,C027,Rohan Joshi,Mumbai,P010,Headphones,Electronics,6,2500,0.0,UPI
+O0947,2025-08-12,C038,Anjali Gupta,DELHI,P006,Notebook,Stationery,1,80,0.0,Cash
+O0881,2025-10-29,C072,Priya Joshi,MUMBAI,P008,T-Shirt,Clothing,8,650,0.15,Card
+O0155,2025-07-17,C095,Karan Desai,BENGALURU,P003,Keyboard, electronics ,4,1500,0.05,Card
+O0288,2025-07-14,C074,Sneha Joshi,Nashik,P007,Pen Set, stationery ,8,150,0.15,Card
+O0623,2025-04-28,C094,Sneha Desai,Nashik,P005,Desk,Furniture,3,12000,0.05,Card
+O0570,2025-08-13,C042,Priya Desai,Mumbai,P006,Notebook,Stationery,9,80,0.0,UPI
+O0765,2025-03-20,C062,Priya Patil,Mumbai,P006,Notebook,Stationery,4,80,0.1,UPI
+O0018,2025-10-18,C001,Rahul Sharma,Pune,P009,Jeans,Clothing,8,1800,0.15,Card
+O0128,2025-05-12,C094,Sneha Desai,Nashik,P010,Headphones,Electronics,8,2500,0.1,Card
+O0323,2025-02-23,C096,Neha Desai,Pune,P009,Jeans, clothing ,2,1800,0.05,Card
+O0256,2025-12-07,C001,Rahul Sharma,Pune,P001,Laptop,Electronics,2,55000,0.15,UPI
+O0678,2025-10-04,C052,Priya Sharma,Mumbai,P007,Pen Set,Stationery,4,150,0.15,Card
+O0992,2025-12-08,C094,Sneha Desai,Nashik,P003,Keyboard,Electronics,0,1500,0.05,Cash
+O0191,2025-12-06,C034,Sneha Gupta,Nashik,P009,Jeans,Clothing,9,1800,0.05,Card
+O0116,2025-12-06,C080,Pooja Joshi,Bengaluru,P010,Headphones,Electronics,10,2500,0.0,UPI
+O0637,2025-08-17,C081,Rahul Gupta,Pune,P005,Desk,Furniture,9,12000,0.0,UPI
+O0607,2025-01-31,C050,Pooja Desai,Bengaluru,P006,Notebook,Stationery,7,80,0.1,Cash
+O0181,2025-12-16,C099,Vijay Desai,Nashik,P010,Headphones,Electronics,6,2500,0.0,Cash
+O0302,2025-02-02,C049,Vijay Desai,Nashik,P001,Laptop, electronics ,10,55000,0.0,Card
+O0781,2025-09-12,C018,Anjali Patil,Delhi,P004,Office Chair,Furniture,1,7500,0.1,Cash
+O0875,2025-08-02,C023,Amit Joshi,Delhi,P004,Office Chair,Furniture,10,7500,0.15,Card
+O0801,2025-03-22,C060,Pooja Sharma,Bengaluru,P007,Pen Set,Stationery,8,150,0.1,Cash
+O0706,2025-08-09,C093,Amit Desai,Delhi,P001,Laptop,Electronics,3,55000,0.05,UPI
+O0824,2025-09-23,C034,Sneha Gupta,Nashik,P003,Keyboard,Electronics,5,1500,0.15,Cash
+O0518,2025-09-13,C044,Sneha Desai,NASHIK,P001,Laptop,Electronics,4,55000,0.15,Card
+O0012,2025-01-28,C038,Anjali Gupta,DELHI,P010,Headphones,Electronics,5,2500,0.15,UPI
+O0046,2025-02-25,C003,Amit Sharma,Delhi,P003,Keyboard,Electronics,10,1500,0.05,Card
+O0942,2025-12-22,C096,Neha Desai,Pune,P009,Jeans,Clothing,10,1800,0.15,Cash
+O0158,2025-02-17,C048,Anjali Desai,Delhi,P010,Headphones,Electronics,2,2500,0.15,UPI
+O0766,2025-01-27,C004,Sneha Sharma,Nashik,P007,Pen Set,Stationery,8,150,0.1,UPI
+O0172,2025-07-26,C029,Vijay Joshi,Nashik,P001,Laptop,Electronics,4,55000,0.05,UPI
+O0017,2025-08-21,C069,Vijay Patil,Nashik,P003,Keyboard,Electronics,2,1500,0.15,UPI
+O0512,2025-02-24,C071,Rahul Joshi,Pune,P009,Jeans, clothing ,1,1800,0.05,Card
+O0049,2025-10-22,C048,Anjali Desai,Delhi,P006,Notebook,Stationery,3,80,0.15,UPI
+O0999,2025-01-19,C057,Rohan Sharma,Mumbai,P009,Jeans,Clothing,5,1800,1.5,Card
+O0924,2025-04-14,C100,Pooja Desai,Bengaluru,P009,Jeans,Clothing,2,1800,0.05,Cash
+O0516,2025-09-20,C040,Pooja Gupta,Bengaluru,P004,Office Chair,Furniture,3,7500,0.15,Cash
+O0707,2025-10-05,C011,Rahul Patil,Pune,P010,Headphones,Electronics,3,2500,0.05,UPI
+O0481,2025-07-25,C024,Sneha Joshi,Nashik,P001,Laptop,Electronics,1,55000,0.05,UPI
+O0284,2025-04-07,C097,Rohan Desai,Mumbai,P004,Office Chair,Furniture,2,7500,0.1,UPI
+O0740,2025-08-28,C093,Amit Desai,Delhi,P006,Notebook,Stationery,10,80,0.05,UPI
+O0886,2025-03-18,C093,Amit Desai,Delhi,P010,Headphones,Electronics,4,2500,0.05,Card
+O0226,2025-06-30,C040,Pooja Gupta,Bengaluru,P001,Laptop,Electronics,10,55000,0.0,Card
+O0027,2025-07-04,C056,Neha Sharma,Pune,P002,Mouse,Electronics,8,650,0.15,Card
+O0804,2025-07-16,C094,Sneha Desai,NASHIK,P006,Notebook,Stationery,7,80,0.15,Cash
+O0438,2025-12-03,C093,Amit Desai,Delhi,P002,Mouse,Electronics,6,650,0.15,UPI
+O0982,2025-08-31,,Rohan Patil,Mumbai,P010,Headphones,Electronics,3,2500,0.1,Card
+O0365,2025-04-22,C029,Vijay Joshi,Nashik,P007,Pen Set, stationery ,3,150,0.05,Card
+O0230,2025-12-18,C096,Neha Desai,Pune,P009,Jeans,Clothing,8,1800,0.1,Card
+O0038,2025-09-21,C021,Rahul Joshi,Pune,P008,T-Shirt,Clothing,4,650,0.15,Card
+O0993,2025-09-06,C066,Neha Patil,Pune,P002,Mouse,Electronics,0,650,0.0,Cash
+O0375,2025-07-30,C084,Sneha Gupta,NASHIK,P008,T-Shirt,Clothing,2,650,0.0,Card
+O0470,2025-09-03,C010,Pooja Sharma,Bengaluru,P002,Mouse, electronics ,9,650,0.0,Cash
+O0995,2025-09-20,C010,Pooja Sharma,Bengaluru,P008,T-Shirt, clothing ,0,650,0.0,UPI
+O0873,2025-05-18,C020,Pooja Patil,Bengaluru,P003,Keyboard,Electronics,9,1500,0.1,Cash
+O0915,2025-03-19,C018,Anjali Patil,Delhi,P006,Notebook,Stationery,8,80,0.15,Card
+O0747,2025-11-14,C037,Rohan Gupta,Mumbai,P010,Headphones,Electronics,6,2500,0.05,UPI
+O0195,2025-01-09,C011,Rahul Patil,Pune,P006,Notebook,Stationery,4,80,0.15,Cash
+O0877,2025-09-02,C029,Vijay Joshi,Nashik,P001,Laptop,Electronics,3,55000,0.15,UPI
+O0887,2025-10-06,C011,Rahul Patil,Pune,P006,Notebook,Stationery,3,80,0.05,Cash
+O0504,2025-05-08,C075,Karan Joshi,Bengaluru,P006,Notebook,Stationery,2,80,0.05,UPI
+O0997,2025-03-17,C017,Rohan Patil,Mumbai,P010,Headphones,Electronics,7,2500,1.5,Cash
+O0853,2025-03-28,C003,Amit Sharma,Delhi,P010,Headphones,Electronics,3,2500,0.05,Card
+O0580,2025-07-19,C022,Priya Joshi,Mumbai,P003,Keyboard,Electronics,6,1500,0.05,Cash
+O0996,2025-07-01,C025,Karan Joshi,Bengaluru,P008,T-Shirt,Clothing,1,650,1.5,Card
+O0163,2025-02-23,C048,Anjali Desai,Delhi,P005,Desk,Furniture,3,12000,0.0,Card
+O0723,2025-12-01,C090,Pooja Gupta,Bengaluru,P009,Jeans,Clothing,5,1800,0.15,UPI
+O0153,2025-08-05,C099,Vijay Desai,Nashik,P004,Office Chair,Furniture,5,7500,0.1,Cash
+O0917,2025-12-28,C050,Pooja Desai,Bengaluru,P008,T-Shirt,Clothing,1,650,0.15,UPI
+O0721,2025-06-18,C045,Karan Desai,Bengaluru,P007,Pen Set,Stationery,3,150,0.15,Card
+O0957,2025-03-23,C094,Sneha Desai,Nashik,P003,Keyboard,Electronics,1,1500,0.15,Card
+O0112,2025-12-02,C087,Rohan Gupta,Mumbai,P006,Notebook,Stationery,2,80,0.15,Card
+O0227,2025-02-07,C014,Sneha Patil,Nashik,P004,Office Chair,Furniture,4,7500,0.0,UPI
+O0709,2025-06-02,C038,Anjali Gupta,Delhi,P010,Headphones,Electronics,4,2500,0.15,Card
+O0104,2025-06-08,C014,Sneha Patil,Nashik,P001,Laptop,Electronics,5,55000,0.0,Card
+O0422,2025-02-01,C095,Karan Desai,Bengaluru,P005,Desk,Furniture,6,12000,0.15,Cash
+O0420,2025-09-10,C082,Priya Gupta,Mumbai,P002,Mouse,Electronics,6,650,0.0,Cash
+O0934,2025-05-03,C078,Anjali Joshi,Delhi,P008,T-Shirt,Clothing,10,650,0.0,Card
+O0587,2025-09-05,C091,Rahul Desai,Pune,P002,Mouse,Electronics,10,650,0.15,UPI
+O0802,2025-05-23,C090,Pooja Gupta,Bengaluru,P005,Desk,Furniture,9,12000,0.0,UPI
+O0673,2025-06-05,C028,Anjali Joshi,Delhi,P003,Keyboard, electronics ,1,1500,0.1,Card
+O0120,2025-07-08,C080,Pooja Joshi,Bengaluru,P010,Headphones, electronics ,5,2500,0.0,Card
+O0054,2025-04-28,C077,Rohan Joshi,Mumbai,P010,Headphones,Electronics,2,2500,0.1,Cash
+O0152,2025-05-16,C018,Anjali Patil,Delhi,P005,Desk,Furniture,1,12000,0.15,UPI
+O0404,2025-04-05,C042,Priya Desai,Mumbai,P003,Keyboard,Electronics,8,1500,0.0,Cash
+O0970,2025-05-29,C006,Neha Sharma,Pune,P006,Notebook,Stationery,10,80,0.05,Card
+O0208,2025-11-16,C049,Vijay Desai,Nashik,P010,Headphones,Electronics,10,2500,0.15,Card
+O0659,2025-05-18,C018,Anjali Patil,Delhi,P010,Headphones, electronics ,3,2500,0.1,Card
+O0866,2025-07-01,C092,Priya Desai,Mumbai,P008,T-Shirt,Clothing,1,650,0.05,Card
+O0784,2025-11-21,C003,Amit Sharma,Delhi,P004,Office Chair,Furniture,1,7500,0.1,Cash
+O0009,2025-10-05,C078,Anjali Joshi,Delhi,P007,Pen Set,Stationery,2,150,0.05,Card
+O0830,2025-07-29,C081,Rahul Gupta,Pune,P009,Jeans,Clothing,2,1800,0.15,Card
+O0037,2025-06-13,C010,Pooja Sharma,Bengaluru,P001,Laptop,Electronics,10,55000,0.0,Card
+O0453,2025-07-04,C053,Amit Sharma,Delhi,P010,Headphones,Electronics,5,2500,0.05,Cash
+O0652,2025-03-13,C098,Anjali Desai,Delhi,P008,T-Shirt, clothing ,10,650,0.0,Cash
+O0254,2025-11-12,C047,Rohan Desai,MUMBAI,P005,Desk,Furniture,8,12000,0.0,UPI
+O0304,2025-04-25,C030,Pooja Joshi,Bengaluru,P002,Mouse,Electronics,8,650,0.05,Cash
+O0768,2025-03-18,C076,Neha Joshi,Pune,P004,Office Chair,Furniture,5,7500,0.0,Card
+O0572,2025-10-12,C089,Vijay Gupta,Nashik,P005,Desk,Furniture,4,12000,0.0,Cash
+O0624,2025-03-24,C084,Sneha Gupta,Nashik,P007,Pen Set, stationery ,4,150,0.15,Card
+O0731,2025-05-09,C012,Priya Patil,Mumbai,P010,Headphones,Electronics,6,2500,0.05,Cash
+O0741,2025-09-07,C036,Neha Gupta,Pune,P004,Office Chair,Furniture,5,7500,0.1,Card
+O0263,2025-02-24,C082,Priya Gupta,Mumbai,P008,T-Shirt,Clothing,4,650,0.1,Cash
+O0611,2025-12-20,C047,Rohan Desai,Mumbai,P006,Notebook,Stationery,10,80,0.1,Card
+O0298,2025-09-23,C096,Neha Desai,PUNE,P001,Laptop,Electronics,3,55000,0.0,UPI
+O0415,2025-03-31,C037,Rohan Gupta,Mumbai,P004,Office Chair,Furniture,1,7500,0.1,Card
+O0151,2025-03-21,C005,Karan Sharma,Bengaluru,P001,Laptop,Electronics,9,55000,0.05,Cash
+O0810,2025-11-05,C070,Pooja Patil,Bengaluru,P001,Laptop,Electronics,7,55000,0.05,Cash
+O0641,2025-07-24,C050,Pooja Desai,Bengaluru,P009,Jeans,Clothing,4,1800,0.15,Card
+O0912,2025-07-21,C034,Sneha Gupta,Nashik,P001,Laptop,Electronics,3,55000,0.1,Card
+O0551,2025-08-08,C027,Rohan Joshi,MUMBAI,P007,Pen Set,Stationery,3,150,0.0,UPI
+O0900,2025-12-11,C004,Sneha Sharma,Nashik,P006,Notebook,Stationery,4,80,0.15,Cash
+O0489,2025-03-05,C066,Neha Patil,Pune,P002,Mouse,Electronics,7,650,0.0,Card
+O0711,2025-04-17,C021,Rahul Joshi,Pune,P003,Keyboard,Electronics,8,1500,0.1,Cash
+O0148,2025-10-24,C016,Neha Patil,Pune,P005,Desk, furniture ,8,12000,0.0,UPI
+O0147,2025-07-20,C075,Karan Joshi,Bengaluru,P006,Notebook,Stationery,7,80,0.0,Cash
+O0742,2025-07-21,C020,Pooja Patil,Bengaluru,P004,Office Chair,Furniture,9,7500,0.15,UPI
+O0998,2025-02-21,C083,Amit Gupta,Delhi,P010,Headphones,Electronics,4,2500,1.5,Card
+O0761,2025-01-08,C043,Amit Desai,Delhi,P005,Desk,Furniture,2,12000,0.15,Card
+O0660,2025-07-10,C095,Karan Desai,Bengaluru,P006,Notebook,Stationery,8,80,0.0,UPI
+O0349,2025-11-20,C002,Priya Sharma,Mumbai,P004,Office Chair,Furniture,4,7500,0.15,UPI
+O0464,2025-04-24,C005,Karan Sharma,Bengaluru,P004,Office Chair,Furniture,10,7500,0.15,Cash
+O0326,2025-01-27,C061,Rahul Patil,Pune,P010,Headphones,Electronics,5,2500,0.15,Card
+O0187,2025-09-21,C059,Vijay Sharma,Nashik,P010,Headphones,Electronics,5,2500,0.0,UPI
+O0124,2025-10-26,C090,Pooja Gupta,Bengaluru,P008,T-Shirt,Clothing,8,650,0.1,UPI
+O0975,2025-02-14,C017,Rohan Patil,Mumbai,P009,Jeans,Clothing,-2,1800,0.1,UPI
+O0609,2025-02-13,C074,Sneha Joshi,Nashik,P010,Headphones,Electronics,1,2500,0.05,Card
+O0144,2025-12-20,C081,Rahul Gupta,PUNE,P007,Pen Set,Stationery,10,150,0.0,Cash
+O0986,invalid-date,C034,Sneha Gupta,Nashik,P002,Mouse,Electronics,2,650,0.1,UPI
+O0198,2025-06-03,C045,Karan Desai,Bengaluru,P007,Pen Set,Stationery,4,150,0.0,Card
+O0610,2025-07-07,C049,Vijay Desai,Nashik,P007,Pen Set, stationery ,10,150,0.05,Card
+O0280,2025-02-24,C099,Vijay Desai,Nashik,P008,T-Shirt,Clothing,5,650,0.15,Card
+O0294,2025-05-21,C059,Vijay Sharma,Nashik,P006,Notebook,Stationery,5,80,0.0,Card
+O0401,2025-09-30,C057,Rohan Sharma,Mumbai,P001,Laptop,Electronics,6,55000,0.05,Cash
+O0123,2025-03-18,C078,Anjali Joshi,Delhi,P010,Headphones,Electronics,7,2500,0.1,Card
+O0184,2025-06-25,C044,Sneha Desai,Nashik,P001,Laptop,Electronics,5,55000,0.15,UPI
+O0203,2025-01-28,C087,Rohan Gupta,Mumbai,P005,Desk,Furniture,2,12000,0.1,Cash
+O0439,2025-12-08,C004,Sneha Sharma,Nashik,P007,Pen Set,Stationery,7,150,0.15,Card
+O0247,2025-03-26,C040,Pooja Gupta,Bengaluru,P005,Desk,Furniture,5,12000,0.0,UPI
+O0416,2025-12-06,C027,Rohan Joshi,Mumbai,P004,Office Chair,Furniture,7,7500,0.05,UPI
+O0815,2025-09-10,C021,Rahul Joshi,PUNE,P001,Laptop,Electronics,6,55000,0.05,Card
+O0787,2025-05-27,C099,Vijay Desai,Nashik,P009,Jeans,Clothing,2,1800,0.1,Cash
+O0929,2025-10-06,C022,Priya Joshi,Mumbai,P004,Office Chair,Furniture,7,7500,0.0,Cash
+O0790,2025-01-23,C042,Priya Desai,Mumbai,P009,Jeans,Clothing,4,1800,0.05,Card
+O0910,2025-02-28,C014,Sneha Patil,Nashik,P004,Office Chair,Furniture,4,7500,0.1,Cash
+O0130,2025-06-04,C096,Neha Desai,Pune,P009,Jeans,Clothing,2,1800,0.05,Cash
+O0638,2025-08-05,C018,Anjali Patil,Delhi,P006,Notebook, stationery ,10,80,0.05,Card
+O0403,2025-05-16,C061,Rahul Patil,Pune,P010,Headphones,Electronics,5,2500,0.1,UPI
+O0001,2025-08-27,C078,Anjali Joshi,DELHI,P001,Laptop, electronics ,5,55000,0.05,Cash
+O0909,2025-04-03,C017,Rohan Patil,Mumbai,P005,Desk,Furniture,8,12000,0.15,Cash
+O0736,2025-05-02,C059,Vijay Sharma,Nashik,P002,Mouse, electronics ,8,650,0.05,Card
+O0936,2025-08-22,C025,Karan Joshi,BENGALURU,P003,Keyboard,Electronics,4,1500,0.1,Cash
+O0220,2025-09-17,C030,Pooja Joshi,Bengaluru,P010,Headphones,Electronics,6,2500,0.05,Card
+O0642,2025-09-28,C036,Neha Gupta,Pune,P008,T-Shirt,Clothing,3,650,0.1,UPI
+O0938,2025-03-17,C088,Anjali Gupta,Delhi,P003,Keyboard,Electronics,7,1500,0.05,UPI
+O0774,2025-11-04,C092,Priya Desai,Mumbai,P007,Pen Set,Stationery,1,150,0.15,UPI
+O0829,2025-11-09,C082,Priya Gupta,Mumbai,P001,Laptop,Electronics,4,55000,0.15,Cash
+O0946,2025-12-14,C065,Karan Patil,Bengaluru,P004,Office Chair, furniture ,7,7500,0.05,UPI
+O0625,2025-06-13,C099,Vijay Desai,Nashik,P003,Keyboard,Electronics,10,1500,0.15,Cash
+O0025,2025-01-13,C086,Neha Gupta,Pune,P010,Headphones,Electronics,3,2500,0.15,UPI
+O0782,2025-01-03,C029,Vijay Joshi,NASHIK,P010,Headphones,Electronics,8,2500,0.0,UPI
+O0387,2025-11-07,C044,Sneha Desai,Nashik,P001,Laptop,Electronics,8,55000,0.0,UPI
+O1000,2025-11-08,C022,Priya Joshi,Mumbai,P002,Mouse,Electronics,10,650,1.5,UPI
+O0510,2025-10-20,C048,Anjali Desai,Delhi,P008,T-Shirt,Clothing,2,650,0.05,UPI
+O0268,2025-02-15,C032,Priya Gupta,Mumbai,P009,Jeans,Clothing,9,1800,0.0,Card
+O0842,2025-04-17,C063,Amit Patil,Delhi,P008,T-Shirt,Clothing,10,650,0.05,UPI
+O0442,2025-12-08,C079,Vijay Joshi,Nashik,P006,Notebook, stationery ,4,80,0.15,Cash
+O0497,2025-04-14,C090,Pooja Gupta,Bengaluru,P005,Desk,Furniture,5,12000,0.1,UPI
+O0113,2025-08-15,C010,Pooja Sharma,Bengaluru,P007,Pen Set, stationery ,8,150,0.1,UPI
+O0692,2025-11-11,C086,Neha Gupta,Pune,P005,Desk,Furniture,4,12000,0.05,Card
+O0233,2025-03-20,C075,Karan Joshi,Bengaluru,P010,Headphones,Electronics,6,2500,0.1,Card
+O0892,2025-04-23,C048,Anjali Desai,DELHI,P005,Desk,Furniture,6,12000,0.0,Card
+O0608,2025-12-17,C050,Pooja Desai,Bengaluru,P010,Headphones,Electronics,6,2500,0.1,Card
+O0672,2025-09-09,C045,Karan Desai,BENGALURU,P003,Keyboard,Electronics,5,1500,0.1,Card
+O0374,2025-03-23,C089,Vijay Gupta,Nashik,P005,Desk,Furniture,7,12000,0.05,UPI
+O0009,2025-10-05,C078,Anjali Joshi,Delhi,P007,Pen Set,Stationery,2,150,0.05,Card
+O0865,2025-11-12,C066,Neha Patil,Pune,P008,T-Shirt,Clothing,2,650,0.15,UPI
+O0234,2025-11-08,C030,Pooja Joshi,Bengaluru,P001,Laptop,Electronics,3,55000,0.05,UPI
+O0807,2025-11-07,C007,Rohan Sharma,Mumbai,P002,Mouse,Electronics,10,650,0.15,UPI
+O0677,2025-03-16,C054,Sneha Sharma,Nashik,P009,Jeans,Clothing,6,1800,0.0,UPI
+O0318,2025-05-02,C025,Karan Joshi,Bengaluru,P008,T-Shirt,Clothing,3,650,0.05,UPI
+O0649,2025-07-27,C083,Amit Gupta,Delhi,P002,Mouse,Electronics,10,650,0.05,UPI
+O0411,2025-06-23,C022,Priya Joshi,Mumbai,P004,Office Chair,Furniture,6,7500,0.05,UPI
+O0921,2025-10-02,C066,Neha Patil,Pune,P005,Desk,Furniture,10,12000,0.1,UPI
+O0710,2025-04-30,C033,Amit Gupta,Delhi,P004,Office Chair,Furniture,1,7500,0.1,UPI
+O0359,2025-04-30,C086,Neha Gupta,Pune,P009,Jeans,Clothing,4,1800,0.15,Card
+O0259,2025-04-13,C001,Rahul Sharma,Pune,P005,Desk,Furniture,9,12000,0.1,Card
+O0745,2025-10-19,C010,Pooja Sharma,Bengaluru,P005,Desk,Furniture,10,12000,0.15,Cash
+O0628,2025-05-31,C064,Sneha Patil,NASHIK,P006,Notebook,Stationery,5,80,0.1,Cash
+O0633,2025-11-22,C066,Neha Patil,Pune,P003,Keyboard,Electronics,3,1500,0.1,UPI
+O0283,2025-02-28,C040,Pooja Gupta,Bengaluru,P007,Pen Set,Stationery,7,150,0.05,UPI
+O0377,2025-01-01,C066,Neha Patil,Pune,P008,T-Shirt,Clothing,10,650,0.0,Cash
+O0385,2025-04-29,C010,Pooja Sharma,Bengaluru,P010,Headphones,Electronics,2,2500,0.05,Card
+O0225,2025-11-09,C100,Pooja Desai,Bengaluru,P002,Mouse, electronics ,8,650,0.1,Card
+O0980,2025-11-30,C009,Vijay Sharma,NASHIK,P008,T-Shirt,Clothing,3,-100,0.1,UPI
+O0837,2025-10-12,C054,Sneha Sharma,NASHIK,P001,Laptop,Electronics,7,55000,0.15,Card
+O0473,2025-05-22,C055,Karan Sharma,Bengaluru,P004,Office Chair,Furniture,6,7500,0.15,Cash
+O0348,2025-02-17,C067,Rohan Patil,Mumbai,P004,Office Chair,Furniture,7,7500,0.1,Card
+O0506,2025-07-25,C028,Anjali Joshi,Delhi,P008,T-Shirt,Clothing,2,650,0.0,Cash
+O0640,2025-03-13,C073,Amit Joshi,Delhi,P002,Mouse,Electronics,6,650,0.15,Cash
+O0015,2025-02-05,C071,Rahul Joshi,Pune,P007,Pen Set, stationery ,4,150,0.15,Cash
+O0798,2025-11-05,C076,Neha Joshi,Pune,P004,Office Chair,Furniture,4,7500,0.1,UPI
+O0953,2025-12-16,C067,Rohan Patil,Mumbai,P005,Desk, furniture ,5,12000,0.0,Cash
+O0928,2025-02-03,C011,Rahul Patil,Pune,P008,T-Shirt,Clothing,7,650,0.0,Card
+O0620,2025-05-08,C029,Vijay Joshi,Nashik,P008,T-Shirt,Clothing,3,650,0.1,UPI
+O0878,2025-11-01,C050,Pooja Desai,Bengaluru,P006,Notebook,Stationery,9,80,0.1,Card
+O0826,2025-10-13,C006,Neha Sharma,PUNE,P004,Office Chair,Furniture,2,7500,0.05,UPI
+O0646,2025-11-12,C011,Rahul Patil,Pune,P001,Laptop,Electronics,5,55000,0.1,Card
+O0869,2025-02-07,C004,Sneha Sharma,Nashik,P005,Desk, furniture ,2,12000,0.05,Card
+O0557,2025-11-10,C006,Neha Sharma,Pune,P006,Notebook,Stationery,9,80,0.1,UPI
+O0985,2025-06-21,,Karan Patil,Bengaluru,P002,Mouse,Electronics,10,650,0.15,Card
+O0578,2025-05-12,C006,Neha Sharma,Pune,P009,Jeans,Clothing,8,1800,0.1,UPI
+O0796,2025-03-06,C077,Rohan Joshi,Mumbai,P003,Keyboard,Electronics,10,1500,0.05,UPI
+O0086,2025-11-03,C075,Karan Joshi,Bengaluru,P010,Headphones,Electronics,9,2500,0.15,UPI
+O0243,2025-07-28,C025,Karan Joshi,BENGALURU,P001,Laptop,Electronics,1,55000,0.15,Card
+O0699,2025-06-06,C091,Rahul Desai,Pune,P001,Laptop,Electronics,4,55000,0.1,UPI
+O0160,2025-05-27,C062,Priya Patil,Mumbai,P008,T-Shirt,Clothing,7,650,0.15,Card
+O0525,2025-08-23,C056,Neha Sharma,Pune,P008,T-Shirt,Clothing,9,650,0.15,UPI
+O0036,2025-10-15,C072,Priya Joshi,Mumbai,P003,Keyboard, electronics ,5,1500,0.1,UPI
+O0541,2025-11-24,C021,Rahul Joshi,Pune,P003,Keyboard,Electronics,6,1500,0.1,Cash
+O0171,2025-11-14,C008,Anjali Sharma,Delhi,P001,Laptop,Electronics,9,55000,0.15,UPI
+O0655,2025-07-03,C058,Anjali Sharma,Delhi,P007,Pen Set,Stationery,2,150,0.1,Cash
+O0913,2025-01-21,C019,Vijay Patil,Nashik,P008,T-Shirt,Clothing,6,650,0.05,Cash
+O0880,2025-04-02,C021,Rahul Joshi,Pune,P007,Pen Set,Stationery,9,150,0.05,UPI
+O0870,2025-10-15,C024,Sneha Joshi,NASHIK,P009,Jeans,Clothing,7,1800,0.0,Card
+O0969,2025-09-01,C038,Anjali Gupta,DELHI,P005,Desk,Furniture,7,12000,0.05,Cash
+O0734,2025-05-19,C067,Rohan Patil,Mumbai,P001,Laptop,Electronics,2,55000,0.05,Cash
+O0096,2025-04-14,C042,Priya Desai,Mumbai,P010,Headphones,Electronics,1,2500,0.0,Card
+O0564,2025-10-31,C040,Pooja Gupta,Bengaluru,P009,Jeans,Clothing,8,1800,0.15,Cash
+O0241,2025-12-08,C052,Priya Sharma,Mumbai,P008,T-Shirt,Clothing,5,650,0.0,UPI
+O0743,2025-08-12,C071,Rahul Joshi,Pune,P005,Desk, furniture ,1,12000,0.1,UPI
+O0575,2025-04-27,C072,Priya Joshi,Mumbai,P010,Headphones, electronics ,6,2500,0.1,Card
+O0691,2025-03-01,C086,Neha Gupta,Pune,P008,T-Shirt,Clothing,5,650,0.0,UPI
+O0461,2025-05-14,C044,Sneha Desai,Nashik,P002,Mouse,Electronics,1,650,0.0,Card
+O0554,2025-02-01,C004,Sneha Sharma,Nashik,P003,Keyboard, electronics ,2,1500,0.15,Card
+O0901,2025-09-03,C069,Vijay Patil,Nashik,P009,Jeans,Clothing,6,1800,0.0,Card
+O0207,2025-04-19,C013,Amit Patil,Delhi,P001,Laptop,Electronics,1,55000,0.1,Cash
+O0393,2025-04-23,C047,Rohan Desai,Mumbai,P008,T-Shirt, clothing ,4,650,0.05,UPI
+O0795,2025-07-28,C016,Neha Patil,Pune,P005,Desk,Furniture,1,12000,0.0,UPI
+O0398,2025-03-09,C040,Pooja Gupta,Bengaluru,P010,Headphones,Electronics,9,2500,0.15,Cash
+O0767,2025-12-15,C001,Rahul Sharma,Pune,P009,Jeans,Clothing,8,1800,0.15,Cash
+O0871,2025-12-03,C089,Vijay Gupta,Nashik,P004,Office Chair,Furniture,9,7500,0.1,Card
+O0218,2025-08-11,C090,Pooja Gupta,Bengaluru,P007,Pen Set, stationery ,7,150,0.05,UPI
+O0005,2025-05-27,C065,Karan Patil,Bengaluru,P008,T-Shirt,Clothing,9,650,0.1,Card
+O0769,2025-02-03,C044,Sneha Desai,Nashik,P009,Jeans,Clothing,4,1800,0.15,Card
+O0643,2025-06-25,C036,Neha Gupta,Pune,P002,Mouse,Electronics,8,650,0.05,UPI
+O0920,2025-07-11,C070,Pooja Patil,Bengaluru,P006,Notebook,Stationery,7,80,0.1,Card
+O0613,2025-08-24,C001,Rahul Sharma,Pune,P006,Notebook,Stationery,5,80,0.05,Cash
+O0739,2025-12-03,C093,Amit Desai,Delhi,P008,T-Shirt,Clothing,1,650,0.15,UPI
+O0547,2025-12-29,C025,Karan Joshi,Bengaluru,P001,Laptop, electronics ,8,55000,0.0,Cash
+O0726,2025-07-21,C057,Rohan Sharma,Mumbai,P007,Pen Set,Stationery,5,150,0.05,Cash
+O0684,2025-02-03,C034,Sneha Gupta,Nashik,P008,T-Shirt,Clothing,10,650,0.0,UPI
+O0099,2025-10-20,C085,Karan Gupta,Bengaluru,P009,Jeans, clothing ,10,1800,0.0,Cash
+O0805,2025-03-13,C042,Priya Desai,Mumbai,P005,Desk,Furniture,6,12000,0.15,Card
+O0728,2025-07-31,C097,Rohan Desai,Mumbai,P005,Desk,Furniture,9,12000,0.0,UPI
+O0574,2025-12-13,C083,Amit Gupta,Delhi,P010,Headphones,Electronics,1,2500,0.05,UPI
+O0407,2025-11-05,C068,Anjali Patil,Delhi,P007,Pen Set, stationery ,1,150,0.05,UPI
+O0503,2025-06-28,C074,Sneha Joshi,Nashik,P001,Laptop,Electronics,5,55000,0.1,UPI
+O0048,2025-06-11,C050,Pooja Desai,Bengaluru,P007,Pen Set,Stationery,10,150,0.0,Card
+O0033,2025-12-17,C037,Rohan Gupta,Mumbai,P007,Pen Set,Stationery,1,150,0.05,UPI
+O0780,2025-07-22,C037,Rohan Gupta,Mumbai,P009,Jeans,Clothing,6,1800,0.1,UPI
+O0840,2025-11-30,C023,Amit Joshi,Delhi,P001,Laptop,Electronics,6,55000,0.15,UPI
+O0201,2025-12-26,C048,Anjali Desai,Delhi,P009,Jeans,Clothing,8,1800,0.1,Cash
+O0135,2025-07-18,C079,Vijay Joshi,Nashik,P008,T-Shirt,Clothing,2,650,0.05,Cash
+O0028,2025-06-02,C041,Rahul Desai,Pune,P005,Desk,Furniture,9,12000,0.05,UPI
+O0903,2025-04-24,C090,Pooja Gupta,BENGALURU,P006,Notebook,Stationery,3,80,0.05,UPI
+O0231,2025-05-07,C029,Vijay Joshi,Nashik,P010,Headphones,Electronics,9,2500,0.05,UPI
+O0490,2025-10-08,C023,Amit Joshi,Delhi,P009,Jeans,Clothing,8,1800,0.15,UPI
+O0773,2025-02-06,C018,Anjali Patil,Delhi,P003,Keyboard,Electronics,8,1500,0.15,Card
+O0379,2025-04-27,C098,Anjali Desai,Delhi,P002,Mouse, electronics ,4,650,0.05,Card
+O0289,2025-10-12,C011,Rahul Patil,Pune,P005,Desk,Furniture,10,12000,0.1,Cash
+O0419,2025-03-14,C013,Amit Patil,DELHI,P005,Desk,Furniture,9,12000,0.15,Cash
+O0675,2025-06-15,C002,Priya Sharma,Mumbai,P005,Desk,Furniture,3,12000,0.05,Card
+O0392,2025-03-15,C076,Neha Joshi,Pune,P004,Office Chair,Furniture,6,7500,0.1,Cash
+O0593,2025-06-01,C072,Priya Joshi,Mumbai,P010,Headphones,Electronics,5,2500,0.1,Card
+O0499,2025-06-16,C043,Amit Desai,Delhi,P010,Headphones,Electronics,7,2500,0.0,Cash
+O0139,2025-03-31,C003,Amit Sharma,Delhi,P009,Jeans,Clothing,3,1800,0.05,UPI
+O0063,2025-11-20,C038,Anjali Gupta,Delhi,P005,Desk,Furniture,1,12000,0.1,Cash
+O0472,2025-08-17,C095,Karan Desai,Bengaluru,P004,Office Chair,Furniture,2,7500,0.15,Cash
+O0648,2025-03-01,C046,Neha Desai,Pune,P006,Notebook,Stationery,5,80,0.0,UPI
+O0129,2025-08-26,C038,Anjali Gupta,Delhi,P002,Mouse,Electronics,10,650,0.0,Cash
+O0004,2025-07-02,C046,Neha Desai,Pune,P009,Jeans,Clothing,4,1800,0.0,Cash
+O0521,2025-06-22,C100,Pooja Desai,Bengaluru,P007,Pen Set,Stationery,7,150,0.05,Cash
+O0839,2025-04-26,C024,Sneha Joshi,Nashik,P008,T-Shirt,Clothing,9,650,0.05,UPI
+O0990,invalid-date,C029,Vijay Joshi,Nashik,P009,Jeans,Clothing,6,1800,0.15,UPI
+O0065,2025-01-25,C013,Amit Patil,Delhi,P001,Laptop,Electronics,9,55000,0.15,UPI
+O0813,2025-03-11,C059,Vijay Sharma,Nashik,P001,Laptop, electronics ,7,55000,0.05,Card
+O0015,2025-02-05,C071,Rahul Joshi,Pune,P007,Pen Set, stationery ,4,150,0.15,Cash
+O0157,2025-06-18,C015,Karan Patil,Bengaluru,P002,Mouse,Electronics,6,650,0.1,Card
+O0041,2025-02-04,C059,Vijay Sharma,Nashik,P002,Mouse,Electronics,7,650,0.1,UPI
+O0493,2025-04-12,C044,Sneha Desai,Nashik,P010,Headphones,Electronics,10,2500,0.0,Card
+O0380,2025-03-18,C043,Amit Desai,Delhi,P002,Mouse,Electronics,1,650,0.05,Cash
+O0188,2025-11-03,C025,Karan Joshi,BENGALURU,P003,Keyboard,Electronics,9,1500,0.15,Card
+O0764,2025-03-12,C030,Pooja Joshi,Bengaluru,P003,Keyboard, electronics ,10,1500,0.0,Cash
+O0217,2025-07-13,C068,Anjali Patil,Delhi,P003,Keyboard,Electronics,1,1500,0.15,Card
+O0792,2025-11-12,C026,Neha Joshi,Pune,P008,T-Shirt, clothing ,4,650,0.0,UPI
+O0053,2025-03-31,C029,Vijay Joshi,Nashik,P002,Mouse,Electronics,7,650,0.1,Cash
+O0879,2025-03-09,C053,Amit Sharma,Delhi,P007,Pen Set,Stationery,5,150,0.0,Card
+O0338,2025-01-27,C060,Pooja Sharma,Bengaluru,P007,Pen Set,Stationery,5,150,0.1,Cash
+O0749,2025-03-10,C039,Vijay Gupta,NASHIK,P007,Pen Set,Stationery,2,150,0.1,UPI
+O0720,2025-12-24,C028,Anjali Joshi,Delhi,P008,T-Shirt,Clothing,5,650,0.15,UPI
+O0725,2025-01-19,C051,Rahul Sharma,Pune,P004,Office Chair,Furniture,2,7500,0.15,Card
+O0296,2025-05-13,C038,Anjali Gupta,Delhi,P004,Office Chair,Furniture,4,7500,0.15,UPI
+O0702,2025-03-24,C094,Sneha Desai,Nashik,P010,Headphones,Electronics,7,2500,0.0,Cash
+O0252,2025-11-12,C048,Anjali Desai,Delhi,P010,Headphones,Electronics,7,2500,0.05,UPI
+O0727,2025-09-02,C026,Neha Joshi,PUNE,P010,Headphones,Electronics,10,2500,0.0,Cash
+O0462,2025-06-24,C100,Pooja Desai,Bengaluru,P004,Office Chair,Furniture,10,7500,0.1,UPI
+O0456,2025-12-06,C053,Amit Sharma,Delhi,P010,Headphones, electronics ,3,2500,0.05,UPI
+O0024,2025-12-25,C044,Sneha Desai,Nashik,P004,Office Chair,Furniture,3,7500,0.05,Card
+O0816,2025-01-22,C058,Anjali Sharma,Delhi,P009,Jeans,Clothing,1,1800,0.05,Card
+O0863,2025-03-16,C034,Sneha Gupta,Nashik,P009,Jeans,Clothing,2,1800,0.0,Card
+O0270,2025-10-17,C018,Anjali Patil,Delhi,P001,Laptop,Electronics,6,55000,0.0,Cash
+O0202,2025-04-14,C073,Amit Joshi,Delhi,P006,Notebook,Stationery,10,80,0.1,Cash
+O0162,2025-12-02,C032,Priya Gupta,Mumbai,P007,Pen Set, stationery ,1,150,0.05,Card
+O0556,2025-04-01,C086,Neha Gupta,Pune,P007,Pen Set,Stationery,9,150,0.0,UPI
+O0730,2025-04-26,C059,Vijay Sharma,Nashik,P004,Office Chair,Furniture,3,7500,0.0,Cash
+O0402,2025-06-19,C072,Priya Joshi,Mumbai,P004,Office Chair,Furniture,1,7500,0.1,UPI
+O0703,2025-09-08,C072,Priya Joshi,Mumbai,P005,Desk,Furniture,10,12000,0.05,Card
+O0477,2025-09-22,C078,Anjali Joshi,Delhi,P006,Notebook, stationery ,5,80,0.0,Cash
+O0822,2025-03-08,C060,Pooja Sharma,Bengaluru,P004,Office Chair,Furniture,3,7500,0.0,Cash
+O0772,2025-10-06,C019,Vijay Patil,Nashik,P001,Laptop,Electronics,4,55000,0.0,UPI
+O0106,2025-06-08,C033,Amit Gupta,Delhi,P008,T-Shirt, clothing ,4,650,0.0,Cash
+O0566,2025-10-18,C053,Amit Sharma,Delhi,P003,Keyboard,Electronics,2,1500,0.05,Cash
+O0390,2025-06-15,C054,Sneha Sharma,Nashik,P006,Notebook,Stationery,9,80,0.0,UPI
+O0002,2025-03-15,C070,Pooja Patil,Bengaluru,P001,Laptop,Electronics,1,55000,0.1,Cash
+O0962,2025-06-21,C033,Amit Gupta,Delhi,P004,Office Chair,Furniture,6,7500,0.05,UPI
+O0010,2025-07-19,C005,Karan Sharma,Bengaluru,P005,Desk,Furniture,2,12000,0.1,Cash
+O0562,2025-06-04,C029,Vijay Joshi,NASHIK,P007,Pen Set,Stationery,2,150,0.15,UPI
+O0932,2025-10-22,C099,Vijay Desai,Nashik,P003,Keyboard, electronics ,9,1500,0.0,Card
+O0081,2025-04-02,C083,Amit Gupta,Delhi,P003,Keyboard,Electronics,8,1500,0.05,UPI
+O0206,2025-12-21,C074,Sneha Joshi,Nashik,P009,Jeans,Clothing,8,1800,0.1,Card
+O0035,2025-10-06,C027,Rohan Joshi,Mumbai,P005,Desk,Furniture,10,12000,0.05,Cash
+O0943,2025-03-31,C047,Rohan Desai,Mumbai,P001,Laptop,Electronics,3,55000,0.15,Cash
+O0776,2025-05-01,C099,Vijay Desai,Nashik,P004,Office Chair,Furniture,3,7500,0.0,UPI
+O0509,2025-11-02,C071,Rahul Joshi,Pune,P002,Mouse,Electronics,2,650,0.15,Card
+O0428,2025-06-10,C041,Rahul Desai,Pune,P007,Pen Set, stationery ,5,150,0.15,Card
+O0455,2025-02-19,C062,Priya Patil,Mumbai,P008,T-Shirt,Clothing,1,650,0.1,Card
+O0367,2025-07-28,C087,Rohan Gupta,Mumbai,P003,Keyboard,Electronics,2,1500,0.05,UPI
+O0092,2025-07-08,C060,Pooja Sharma,Bengaluru,P005,Desk, furniture ,7,12000,0.15,Card
+O0340,2025-08-02,C085,Karan Gupta,Bengaluru,P010,Headphones,Electronics,1,2500,0.15,Card
+O0898,2025-01-23,C039,Vijay Gupta,Nashik,P004,Office Chair,Furniture,9,7500,0.0,Cash
+O0565,2025-10-10,C025,Karan Joshi,Bengaluru,P008,T-Shirt,Clothing,8,650,0.05,Cash
+O0346,2025-05-27,C065,Karan Patil,Bengaluru,P002,Mouse,Electronics,4,650,0.1,Card
+O0777,2025-06-03,C058,Anjali Sharma,Delhi,P002,Mouse,Electronics,5,650,0.15,Card
+O0242,2025-09-27,C096,Neha Desai,Pune,P010,Headphones,Electronics,2,2500,0.05,UPI
+O0014,2025-12-10,C067,Rohan Patil,Mumbai,P006,Notebook,Stationery,5,80,0.0,Cash
+O0316,2025-11-17,C025,Karan Joshi,Bengaluru,P002,Mouse, electronics ,8,650,0.0,Cash
+O0601,2025-02-26,C062,Priya Patil,Mumbai,P005,Desk,Furniture,7,12000,0.15,UPI
+O0388,2025-09-30,C066,Neha Patil,Pune,P004,Office Chair,Furniture,9,7500,0.05,UPI
+O0274,2025-09-21,C028,Anjali Joshi,Delhi,P002,Mouse, electronics ,1,650,0.05,Card
+O0167,2025-12-18,C037,Rohan Gupta,Mumbai,P006,Notebook,Stationery,6,80,0.15,Cash
+O0841,2025-05-26,C017,Rohan Patil,Mumbai,P004,Office Chair, furniture ,6,7500,0.15,Card
+O0020,2025-01-14,C057,Rohan Sharma,Mumbai,P006,Notebook,Stationery,2,80,0.0,UPI
+O0647,2025-03-07,C025,Karan Joshi,Bengaluru,P007,Pen Set,Stationery,1,150,0.15,UPI
+O0819,2025-12-12,C063,Amit Patil,Delhi,P008,T-Shirt,Clothing,6,650,0.0,Card
+O0485,2025-08-17,C087,Rohan Gupta,MUMBAI,P007,Pen Set,Stationery,10,150,0.0,Card
+O0008,2025-01-25,C036,Neha Gupta,Pune,P008,T-Shirt, clothing ,10,650,0.05,Cash
+O0505,2025-02-11,C063,Amit Patil,Delhi,P004,Office Chair, furniture ,8,7500,0.0,Cash
+O0832,2025-12-07,C093,Amit Desai,Delhi,P010,Headphones,Electronics,9,2500,0.1,Card
+O0244,2025-10-16,C052,Priya Sharma,Mumbai,P003,Keyboard,Electronics,4,1500,0.0,UPI
+O0567,2025-01-03,C097,Rohan Desai,Mumbai,P005,Desk,Furniture,8,12000,0.15,Cash
+O0876,2025-09-18,C043,Amit Desai,Delhi,P002,Mouse, electronics ,6,650,0.05,Card
+O0563,2025-09-03,C051,Rahul Sharma,Pune,P004,Office Chair,Furniture,6,7500,0.1,Card
+O0979,2025-10-15,C067,Rohan Patil,Mumbai,P010,Headphones,Electronics,5,-100,0.1,UPI
+O0687,2025-03-17,C014,Sneha Patil,Nashik,P001,Laptop, electronics ,1,55000,0.1,Cash
+O0958,2025-01-07,C046,Neha Desai,PUNE,P009,Jeans,Clothing,1,1800,0.05,UPI
+O0190,2025-09-22,C006,Neha Sharma,Pune,P007,Pen Set, stationery ,4,150,0.1,Card
+O0783,2025-09-16,C087,Rohan Gupta,Mumbai,P010,Headphones,Electronics,9,2500,0.0,UPI
+O0976,2025-04-04,C059,Vijay Sharma,Nashik,P002,Mouse,Electronics,7,-100,0.05,Card
+O0700,2025-07-22,C050,Pooja Desai,Bengaluru,P006,Notebook,Stationery,2,80,0.15,UPI
+O0476,2025-02-11,C040,Pooja Gupta,Bengaluru,P002,Mouse,Electronics,1,650,0.1,UPI
+O0682,2025-12-25,C093,Amit Desai,Delhi,P003,Keyboard,Electronics,10,1500,0.1,UPI
+O0511,2025-05-20,C031,Rahul Gupta,Pune,P003,Keyboard,Electronics,2,1500,0.1,Card
+O0059,2025-07-14,C017,Rohan Patil,Mumbai,P002,Mouse,Electronics,1,650,0.05,Card
+O0475,2025-11-11,C046,Neha Desai,Pune,P005,Desk,Furniture,4,12000,0.05,Card
+O0561,2025-01-17,C075,Karan Joshi,Bengaluru,P010,Headphones, electronics ,9,2500,0.0,Cash
+O0857,2025-01-30,C066,Neha Patil,Pune,P005,Desk,Furniture,10,12000,0.05,UPI
+O0748,2025-06-21,C007,Rohan Sharma,Mumbai,P009,Jeans,Clothing,4,1800,0.1,UPI
+O0253,2025-04-01,C034,Sneha Gupta,Nashik,P008,T-Shirt, clothing ,10,650,0.05,UPI
+O0022,2025-07-29,C077,Rohan Joshi,Mumbai,P001,Laptop, electronics ,7,55000,0.1,Card
+O0314,2025-05-21,C011,Rahul Patil,Pune,P008,T-Shirt,Clothing,3,650,0.0,Cash
+O0460,2025-11-19,C088,Anjali Gupta,Delhi,P010,Headphones,Electronics,7,2500,0.05,Card
+O0161,2025-11-03,C041,Rahul Desai,Pune,P002,Mouse,Electronics,3,650,0.15,Card
+O0277,2025-11-03,C088,Anjali Gupta,Delhi,P009,Jeans,Clothing,3,1800,0.1,Card
+O0956,2025-11-04,C013,Amit Patil,Delhi,P009,Jeans,Clothing,5,1800,0.1,Card
+O0192,2025-09-09,C077,Rohan Joshi,Mumbai,P006,Notebook,Stationery,9,80,0.05,Card
+O0386,2025-07-06,C007,Rohan Sharma,MUMBAI,P003,Keyboard, electronics ,1,1500,0.0,UPI
+O0806,2025-05-23,C011,Rahul Patil,Pune,P004,Office Chair, furniture ,3,7500,0.15,Card
+O0414,2025-08-26,C014,Sneha Patil,Nashik,P001,Laptop, electronics ,9,55000,0.0,UPI
+O0492,2025-07-13,C050,Pooja Desai,Bengaluru,P006,Notebook,Stationery,6,80,0.0,Card
+O0344,2025-11-23,C041,Rahul Desai,Pune,P004,Office Chair, furniture ,6,7500,0.0,Cash
+O0770,2025-04-17,C044,Sneha Desai,Nashik,P006,Notebook,Stationery,6,80,0.1,Cash
+O0309,2025-01-30,C017,Rohan Patil,MUMBAI,P006,Notebook, stationery ,3,80,0.05,UPI
+O0662,2025-08-04,C025,Karan Joshi,Bengaluru,P008,T-Shirt,Clothing,7,650,0.05,Cash
+O0131,2025-02-14,C064,Sneha Patil,Nashik,P009,Jeans,Clothing,2,1800,0.05,Card
+O0664,2025-06-14,C016,Neha Patil,Pune,P006,Notebook,Stationery,1,80,0.1,Cash
+O0872,2025-02-01,C078,Anjali Joshi,Delhi,P004,Office Chair,Furniture,3,7500,0.0,Card
+O0100,2025-07-31,C081,Rahul Gupta,PUNE,P004,Office Chair,Furniture,8,7500,0.1,Card
+O0373,2025-08-03,C014,Sneha Patil,Nashik,P010,Headphones,Electronics,8,2500,0.0,UPI
+O0088,2025-04-27,C083,Amit Gupta,Delhi,P002,Mouse,Electronics,4,650,0.15,UPI
+O0459,2025-03-31,C098,Anjali Desai,Delhi,P005,Desk,Furniture,1,12000,0.1,Card
+O0331,2025-01-20,C063,Amit Patil,DELHI,P007,Pen Set,Stationery,8,150,0.1,Cash
+O0215,2025-11-28,C005,Karan Sharma,Bengaluru,P004,Office Chair,Furniture,3,7500,0.0,Card
+O0467,2025-09-16,C057,Rohan Sharma,Mumbai,P009,Jeans,Clothing,4,1800,0.15,Card
+O0122,2025-06-28,C009,Vijay Sharma,NASHIK,P008,T-Shirt,Clothing,7,650,0.1,Card
+O0615,2025-02-08,C016,Neha Patil,Pune,P010,Headphones,Electronics,10,2500,0.15,UPI
+O0021,2025-08-27,C067,Rohan Patil,Mumbai,P005,Desk,Furniture,5,12000,0.15,Card
+O0701,2025-05-06,C075,Karan Joshi,Bengaluru,P007,Pen Set, stationery ,2,150,0.05,Cash
+O0072,2025-01-10,C081,Rahul Gupta,Pune,P009,Jeans,Clothing,8,1800,0.0,Cash
+O0107,2025-10-17,C030,Pooja Joshi,Bengaluru,P003,Keyboard,Electronics,10,1500,0.1,Cash
+O0271,2025-12-04,C001,Rahul Sharma,Pune,P003,Keyboard,Electronics,1,1500,0.1,Cash
+O0861,2025-04-15,C003,Amit Sharma,Delhi,P004,Office Chair,Furniture,9,7500,0.05,UPI

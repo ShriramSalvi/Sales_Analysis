@@ -1,0 +1,31 @@
+order_id,order_date,customer_id,customer_name,city,product_id,product_name,category,quantity,unit_price,discount,payment_method
+O0987,,C025,Karan Joshi,Bengaluru,P004,Office Chair,Furniture,10,7500,0.0,Cash
+O0974,2025-10-12,C071,Rahul Joshi,Pune,P003,Keyboard,electronics,-2,1500,0.1,UPI
+O0984,2025-12-06,,Anjali Gupta,Delhi,P007,Pen Set,Stationery,2,150,0.0,Cash
+O0983,2025-07-16,,Amit Gupta,Delhi,P002,Mouse,Electronics,8,650,0.0,Cash
+O0973,2025-04-04,C025,Karan Joshi,Bengaluru,P009,Jeans,Clothing,-2,1800,0.15,UPI
+O0991,2025-03-14,C047,Rohan Desai,Mumbai,P003,Keyboard,Electronics,0,1500,0.05,UPI
+O0981,2025-11-01,,Vijay Desai,Nashik,P002,Mouse,electronics,3,650,0.0,Cash
+O0989,,C026,Neha Joshi,Pune,P002,Mouse,Electronics,6,650,0.05,UPI
+O0971,2025-11-15,C071,Rahul Joshi,Pune,P007,Pen Set,Stationery,-2,150,0.1,Card
+O0977,2025-05-05,C037,Rohan Gupta,Mumbai,P005,Desk,Furniture,7,-100,0.1,Card
+O0988,,C097,Rohan Desai,Mumbai,P007,Pen Set,stationery,2,150,0.1,Card
+O0978,2025-11-30,C021,Rahul Joshi,Pune,P006,Notebook,Stationery,6,-100,0.1,Cash
+O0994,2025-03-05,C088,Anjali Gupta,Delhi,P007,Pen Set,Stationery,0,150,0.15,UPI
+O0972,2025-02-13,C068,Anjali Patil,Delhi,P002,Mouse,Electronics,-2,650,0.05,UPI
+O0992,2025-12-08,C094,Sneha Desai,Nashik,P003,Keyboard,Electronics,0,1500,0.05,Cash
+O0999,2025-01-19,C057,Rohan Sharma,Mumbai,P009,Jeans,Clothing,5,1800,1.5,Card
+O0982,2025-08-31,,Rohan Patil,Mumbai,P010,Headphones,Electronics,3,2500,0.1,Card
+O0993,2025-09-06,C066,Neha Patil,Pune,P002,Mouse,Electronics,0,650,0.0,Cash
+O0995,2025-09-20,C010,Pooja Sharma,Bengaluru,P008,T-Shirt,clothing,0,650,0.0,UPI
+O0997,2025-03-17,C017,Rohan Patil,Mumbai,P010,Headphones,Electronics,7,2500,1.5,Cash
+O0996,2025-07-01,C025,Karan Joshi,Bengaluru,P008,T-Shirt,Clothing,1,650,1.5,Card
+O0998,2025-02-21,C083,Amit Gupta,Delhi,P010,Headphones,Electronics,4,2500,1.5,Card
+O0975,2025-02-14,C017,Rohan Patil,Mumbai,P009,Jeans,Clothing,-2,1800,0.1,UPI
+O0986,,C034,Sneha Gupta,Nashik,P002,Mouse,Electronics,2,650,0.1,UPI
+O1000,2025-11-08,C022,Priya Joshi,Mumbai,P002,Mouse,Electronics,10,650,1.5,UPI
+O0980,2025-11-30,C009,Vijay Sharma,Nashik,P008,T-Shirt,Clothing,3,-100,0.1,UPI
+O0985,2025-06-21,,Karan Patil,Bengaluru,P002,Mouse,Electronics,10,650,0.15,Card
+O0990,,C029,Vijay Joshi,Nashik,P009,Jeans,Clothing,6,1800,0.15,UPI
+O0979,2025-10-15,C067,Rohan Patil,Mumbai,P010,Headphones,Electronics,5,-100,0.1,UPI
+O0976,2025-04-04,C059,Vijay Sharma,Nashik,P002,Mouse,Electronics,7,-100,0.05,Card
